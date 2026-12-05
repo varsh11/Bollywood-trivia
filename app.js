@@ -45,7 +45,7 @@ function undoLast(){
 }
 function nextQ(){
   stopTimer();
-  if(S.qi+1 < qList().length){ S.qi++; S.revealed=false; save(); go('#/question'); }
+  if(S.qi+1 < qList().length){ S.qi++; S.revealed=false; save(); go('#/question'); render(); }
   else { S.phase='summary'; save(); go('#/summary'); }
 }
 async function loadData(){
