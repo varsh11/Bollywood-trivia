@@ -22,7 +22,15 @@ function esc(s){ return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&l
 function stopTimer(){ if(timerId){clearInterval(timerId); timerId=null;} }
 function startTimer(sec){ stopTimer(); timeLeft=sec; timerPaused=false; tick(); timerId=setInterval(()=>{ if(!timerPaused){ timeLeft--; tick(); if(timeLeft<=0){ stopTimer(); } } },1000); }
 function tick(){ const el=$('#timer'); if(el){ el.textContent=timeLeft+'s'; el.classList.toggle('low', timeLeft<=10 && timeLeft>0); } }
-function go(hash){ location.hash=hash; }
+function go(hash){
+  // Setting location.hash to the value it already has does NOT fire
+  // hashchange, so a same-page navigation (e.g. Next Question, which
+  // stays on #/question) would silently do nothing. Render directly
+  // in that case. This was the bug: Show Answer -> award a team ->
+  // Next Question stayed on the same question in Sample and Full Game.
+  if(location.hash===hash){ render(); }
+  else { location.hash=hash; }
+}
 function award(teamIdx, pts, note){
   S.scores[teamIdx]=S.scores[teamIdx]||{};
   S.scores[teamIdx][S.round]=(S.scores[teamIdx][S.round]||0)+pts;
