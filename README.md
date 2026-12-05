@@ -26,7 +26,7 @@ All rounds use the same rules in both modes, except for the question count.
 | Round | Name | Full / Sample | Time per question | Scoring |
 |---|---|---|---|---|
 | 1 | Finish the Dialogue | 12 / 5 | 30 sec | +1 per correct completion |
-| 2 | Picture Round | 12 / 5 | 30 sec | +1 per correct movie |
+| 2 | Guess the Movie from the Picture | 12 / 5 | 30 sec | +1 per correct movie |
 | 3 | Guess the Movie from Emojis | 12 / 5 | 30 sec | +1 per correct movie |
 | 4 | Rapid Fire Buzzer | 12 / 5 | 10 sec | +1 correct, −1 wrong |
 
@@ -35,10 +35,8 @@ All rounds use the same rules in both modes, except for the question count.
 ### Round 1 — Finish the Dialogue
 The app shows the first half of a famous line. The team must say the exact second half. Naming the movie alone does **not** count. Every question in the Full Game is a true completion.
 
-### Round 2 — Picture Round
-Guess the movie from a cropped poster. The builder (Mouser, not the host) was to source, crop, and verify all posters. **In this v1 build, no official posters were fetched and no binary images are in the repo**, because the bulk push path only accepts UTF-8 text files. The Picture Round therefore uses stylised cropped-poster stand-in cards in the app — a key visual clue with no actors and no title.
-
-Movie posters are copyrighted. This app is for a private party only. Do not publish poster images from this app elsewhere.
+### Round 2 — Guess the Movie from the Picture
+Guess the movie from a picture. Each question shows a picture that is relevant to the movie — a key scene, object or place from it — with no actor faces and no title text. The pictures are AI-generated images made for this game, in `images/picture-round/` (12 Full Game + 5 Sample Mode). This app is for a private party only. Do not publish the pictures from this app elsewhere.
 
 ### Round 3 — Guess the Movie from Emojis
 The app shows 4–6 emojis that tell the plot. Guess the movie. No audio, no Spotify, no Wi-Fi needed. This round replaced the original "Music in 5 Seconds" round and the later lyrics round.
@@ -51,8 +49,8 @@ The fast shout-out round. No turns — all 3–4 teams compete at the same time 
 ## How to play (host)
 1. Open the live app and choose **Sample Mode** (practice, 5 per round) or **Full Game** (12 per round).
 2. Set up 3 or 4 teams — team names, player names (4–5 per team), team colours.
-3. Each round starts with one simple instruction on the TV screen, for example Round 1: "Finish the line. First half is on screen — shout the second half." Round 2: "Guess the movie from the cropped poster." Round 3: "Guess the movie from the emojis." Round 4: "Shout first. Right answer +1, wrong answer −1."
-4. On each question, the host taps **Show Answer** to reveal the answer on TV, then taps the team that got it right. The app auto-calculates per-round and total scores and re-sorts the live leaderboard. There is a one-step Undo for the last award, and a "No one got it" option (0 points).
+3. Each round starts with one simple instruction on the TV screen, for example Round 1: "Finish the line. First half is on screen — shout the second half." Round 2: "Guess the movie from the picture." Round 3: "Guess the movie from the emojis." Round 4: "Shout first. Right answer +1, wrong answer −1."
+4. On each question, the host can award points **before** revealing the answer — tap a team (Round 4: tap a team, then Correct +1 or Wrong −1), then tap **Show Answer** whenever you want to reveal it on TV. The app auto-calculates per-round and total scores and re-sorts the live leaderboard. There is a one-step Undo for the last award, and a "No one got it" option (0 points).
 5. After each round there is a Round Summary. At the end there is a Winner screen (confetti, final totals, Play Again / New Game).
 
 ## Host Cheat Sheet
@@ -74,6 +72,7 @@ Use it to check an answer *before* you tap Show Answer on the TV screen.
 - `styles.css` — Bollywood premiere-night styling
 - `questions.json` — 48 Full Game questions (12 per round) + tie-breaker
 - `sample-questions.json` — 20 Sample Mode questions (5 per round)
+- `images/picture-round/` — 17 picture-clue images for Round 2 (12 Full Game + 5 Sample Mode)
 - `README.md` — this file
 - `.github/workflows/pages.yml` — **not in this repo** (see Deployment). It exists in the builder's local copy only.
 
