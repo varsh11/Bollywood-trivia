@@ -38,8 +38,10 @@ label{font-weight:700;font-size:14px;display:block;margin:12px 0 5px}
 table{width:100%;border-collapse:collapse;font-size:17px}
 th,td{padding:11px 8px;border-bottom:1px solid var(--line);text-align:left}
 th{color:var(--gold2)}
-.poster{border:3px solid var(--gold);border-radius:16px;padding:28px;text-align:center;background:linear-gradient(160deg,#3d0a18,#1f0710);font-size:22px}
-.poster .big{font-size:64px}
+.picture{border:3px solid var(--gold);border-radius:16px;padding:28px;text-align:center;background:linear-gradient(160deg,#3d0a18,#1f0710);font-size:22px}
+.picture .big{font-size:64px}
+.picture img.pic{max-width:100%;max-height:62vh;width:auto;height:auto;border-radius:12px;display:block;margin:0 auto}
+.cheat-thumb{width:120px;height:auto;border-radius:8px;display:block;margin:6px 0}
 .muted{color:var(--muted)}
 .pill{display:inline-block;padding:4px 10px;border-radius:999px;background:#3d0a18;border:1px solid var(--line);font-size:13px}
 .confetti{font-size:52px;text-align:center}
