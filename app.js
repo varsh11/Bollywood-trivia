@@ -6,6 +6,9 @@ let DATA={full:null,sample:null};
 let timerId=null, timeLeft=0, timerPaused=false;
 const COLOURS=['#e11d48','#0ea5e9','#22c55e','#f59e0b'];
 const DEFAULT_TEAMS=[{name:'Sholay Stars',players:'Player 1, Player 2, Player 3, Player 4'},{name:'DDLJ Divas',players:'Player 1, Player 2, Player 3, Player 4'},{name:'3 Idiots',players:'Player 1, Player 2, Player 3, Player 4'}];
+// Predefined name for the 4th team when it is added — no more generic "Team 4".
+// Default is still 3 teams; the 4th is only added when the host chooses 4.
+const PRESET_TEAM_NAMES=['Sholay Stars','DDLJ Divas','3 Idiots','Chak De! Champions'];
 function key(mode){return 'btv1-'+mode;}
 function loadState(mode){
   try{const s=JSON.parse(localStorage.getItem(key(mode))); if(s&&s.teams) return s;}catch(e){}
@@ -88,7 +91,7 @@ function renderSetup(){
   </div>`;
   $('#nTeams').onchange=e=>{
     const n=+e.target.value;
-    while(S.teams.length<n) S.teams.push({name:'Team '+(S.teams.length+1), players:'Player 1, Player 2, Player 3, Player 4'});
+    while(S.teams.length<n) S.teams.push({name:PRESET_TEAM_NAMES[S.teams.length]||('Team '+(S.teams.length+1)), players:'Player 1, Player 2, Player 3, Player 4'});
     S.teams=S.teams.slice(0,n); save(); renderSetup();
   };
   appEl.querySelectorAll('input[data-ti]').forEach(inp=>inp.onchange=()=>{ S.teams[+inp.dataset.ti][inp.dataset.f]=inp.value; save(); });
