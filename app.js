@@ -52,8 +52,8 @@ function nextQ(){
   else { S.phase='summary'; save(); go('#/summary'); }
 }
 async function loadData(){
-  if(!DATA.full){ DATA.full=await (await fetch(new URL('questions.json?v=4', location.href))).json(); }
-  if(!DATA.sample){ DATA.sample=await (await fetch(new URL('sample-questions.json?v=4', location.href))).json(); }
+  if(!DATA.full){ DATA.full=await (await fetch(new URL('questions.json?v=5', location.href))).json(); }
+  if(!DATA.sample){ DATA.sample=await (await fetch(new URL('sample-questions.json?v=5', location.href))).json(); }
 }
 function modeBadge(){
   const b=$('#modeBadge');
@@ -74,7 +74,7 @@ function renderHome(){
     <div class="card"><h2>Play Sample Mode</h2><p>5 questions per round · 20 total · about 20 minutes.<br><span class="muted">Practice questions only — the best questions stay fresh for the real night. Try it with your wife first.</span></p><button id="sampleBtn" type="button">Play Sample Mode</button></div>
     <div class="card"><h2>Play Full Game</h2><p>12 questions per round · 48 total · about 45–55 minutes.<br><span class="muted">The best questions, saved for the Christmas party night.</span></p><button id="fullBtn" type="button">Play Full Game</button></div>
   </div>
-  <p class="muted" style="margin-top:18px">Rounds: 1 Finish the Dialogue · 2 Guess the Movie from the Picture · 3 Guess the Movie from Emojis · 4 Rapid Fire Buzzer (+1 correct, −1 wrong). Sample scores never carry into the Full Game.</p>`;
+  <p class="muted" style="margin-top:18px">Rounds: 1 Finish the Dialogue · 2 Guess the Movie from the One-Line Plot · 3 Guess the Movie from Emojis · 4 Rapid Fire Buzzer (+1 correct, −1 wrong). Sample scores never carry into the Full Game.</p>`;
   $('#sampleBtn').onclick=()=>{ S=loadState('sample'); S.phase='setup'; save(); go('#/setup'); };
   $('#fullBtn').onclick=()=>{ S=loadState('full'); S.phase='setup'; save(); go('#/setup'); };
 }
@@ -112,12 +112,11 @@ function renderIntro(){
 }
 function renderQuestion(){
   const r=modeData().rounds[S.round-1], q=curQ();
-  const isPic=S.round===2, isEmoji=S.round===3;
+  const isEmoji=S.round===3;
   let centre='';
-  if(isPic) centre=q.image?`<div class="picture"><img class="pic" src="${esc(q.image)}" alt="Picture clue — guess the movie"><p class="muted">Guess the movie from the picture.</p></div>`:`<div class="picture"><div class="big">${esc(q.clue||'🎬')}</div><p>${esc(q.prompt)}</p><p class="muted">Guess the movie from the picture.</p></div>`;
-  else if(isEmoji) centre=`<div class="emoji">${esc(q.prompt)}</div>`;
+  if(isEmoji) centre=`<div class="emoji">${esc(q.prompt)}</div>`;
   else centre=`<div class="q">${esc(q.prompt)}</div>`;
-  const ans = isPic ? `${esc(q.answer)} — ${esc(q.clue||'')}` : (q.hint? `${esc(q.answer)} — ${esc(q.hint)}` : esc(q.answer));
+  const ans = q.hint? `${esc(q.answer)} — ${esc(q.hint)}` : esc(q.answer);
   appEl.innerHTML=`<p><span class="pill">Round ${S.round} · ${esc(r.name)} · Question ${S.qi+1} of ${r.questions.length} · ${S.mode==='sample'?'SAMPLE MODE':'FULL GAME'}</span></p>
   <div class="timer" id="timer">${r.timeSeconds}s</div>
   <div class="row"><button class="small ghost" id="pauseBtn" type="button">Pause / Resume</button><button class="small ghost" id="resetTimerBtn" type="button">Reset timer</button></div>
@@ -187,7 +186,7 @@ function renderCheat(){
   appEl.innerHTML=`<h1>Host Cheat Sheet</h1><p><span class="badge ${S.mode==='sample'?'sample':''}">${S.mode==='sample'?'SAMPLE MODE — sample Q&As only':'FULL GAME — main Q&As only'}</span> <span class="muted">Separate page · never on TV · print before the party if you like.</span></p>
   <div class="card"><h3>Teams</h3><p>${S.teams.map((t,i)=>`<span style="color:${COLOURS[i]}">●</span> <b>${esc(t.name)}</b> — ${esc(t.players)}`).join('<br>')}</p>${leaderboardHTML()}</div>
   <div class="card"><h3>Award log (newest first — tap Undo to reverse the last one)</h3><ul class="log">${S.log.length?S.log.map(l=>`<li>${esc(l.q)} · Round ${l.round} · ${esc(l.team)} · ${l.pts>0?'+':''}${l.pts} ${esc(l.note||'')}</li>`).join(''):'<li>No awards yet.</li>'}</ul><button class="ghost" id="undo2" type="button">Undo last award</button> <button class="ghost" id="printBtn" type="button">Print cheat sheet</button></div>
-  ${d.rounds.map(r=>`<div class="card"><h3>Round ${r.round} — ${esc(r.name)}</h3><ul class="log">${r.questions.map((q,qi)=>{ const idx=all.findIndex(x=>x.id===q.id); const isCur=idx===curIdx; return `<li style="${isCur?'background:#3d0a18;padding:6px;border-radius:8px':''}">${isCur?'<b>CURRENT → </b>':''}<b>${q.id}</b> — ${esc(q.prompt)}<br><b>Answer:</b> ${esc(q.answer)}${q.hint?` — ${esc(q.hint)}`:''}${q.clue?` — ${esc(q.clue)}`:''}${q.image?`<br><img class="cheat-thumb" src="${esc(q.image)}" alt="Picture clue">`:''}</li>`; }).join('')}</ul></div>`).join('')}
+  ${d.rounds.map(r=>`<div class="card"><h3>Round ${r.round} — ${esc(r.name)}</h3><ul class="log">${r.questions.map((q,qi)=>{ const idx=all.findIndex(x=>x.id===q.id); const isCur=idx===curIdx; return `<li style="${isCur?'background:#3d0a18;padding:6px;border-radius:8px':''}">${isCur?'<b>CURRENT → </b>':''}<b>${q.id}</b> — ${esc(q.prompt)}<br><b>Answer:</b> ${esc(q.answer)}${q.hint?` — ${esc(q.hint)}`:''}</li>`; }).join('')}</ul></div>`).join('')}
   <div class="row"><button id="backBtn" type="button">Back to Game</button></div>`;
   $('#undo2').onclick=()=>undoLast();
   $('#printBtn').onclick=()=>window.print();
