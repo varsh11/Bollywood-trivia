@@ -82,104 +82,80 @@
       "timeSeconds": 30
     },
     {
-      "instruction": "Guess the movie from the picture.",
-      "name": "Guess the Movie from the Picture",
+      "instruction": "Guess the movie from the one-line plot.",
+      "name": "Guess the Movie from the One-Line Plot",
       "questions": [
         {
           "answer": "Sholay",
-          "clue": "🏍️ dusty village road",
           "id": "R2Q1",
           "movie": "Sholay",
-          "prompt": "Picture — a motorcycle with a sidecar on a dusty desert road, no actors, no title",
-          "image": "images/picture-round/sholay.jpg"
+          "prompt": "A retired policeman with no arms hires two crooks to catch the bandit who ruined his family."
         },
         {
           "answer": "Dilwale Dulhania Le Jayenge",
-          "clue": "🌾🚂 mustard field",
           "id": "R2Q2",
           "movie": "Dilwale Dulhania Le Jayenge",
-          "prompt": "Picture — a yellow mustard field, a train, and a red scarf, no actors, no title",
-          "image": "images/picture-round/ddlj.jpg"
+          "prompt": "A boy falls in love on a Europe trip, then follows the girl to Punjab to win over her very strict father instead of just eloping."
         },
         {
           "answer": "3 Idiots",
-          "clue": "🛵🎓 scooter",
           "id": "R2Q3",
           "movie": "3 Idiots",
-          "prompt": "Picture — a red scooter and graduation caps on a college campus, no faces, no title",
-          "image": "images/picture-round/3-idiots.jpg"
+          "prompt": "Three engineering students question the whole education system, mostly by following the one friend who actually enjoys learning."
         },
         {
           "answer": "Chak De! India",
-          "clue": "🏑 blue jerseys",
           "id": "R2Q4",
           "movie": "Chak De! India",
-          "prompt": "Picture — hockey sticks and blue jerseys on a hockey field, no faces, no title",
-          "image": "images/picture-round/chak-de-india.jpg"
+          "prompt": "A disgraced hockey captain redeems himself by coaching the women’s team nobody believed in."
         },
         {
           "answer": "Munna Bhai M.B.B.S.",
-          "clue": "📻 white kurta",
           "id": "R2Q5",
           "movie": "Munna Bhai M.B.B.S.",
-          "prompt": "Picture — a white kurta, a transistor radio and a stethoscope in a hospital corridor, no face, no title",
-          "image": "images/picture-round/munna-bhai.jpg"
+          "prompt": "A Mumbai goon fakes being a doctor to impress his parents, then actually joins medical college and hugs everyone better."
         },
         {
           "answer": "Andhadhun",
-          "clue": "🎹 piano keys",
           "id": "R2Q6",
           "movie": "Andhadhun",
-          "prompt": "Picture — piano keys in the dark with dark sunglasses, no face, no title",
-          "image": "images/picture-round/andhadhun.jpg"
+          "prompt": "A man fakes being blind to play the piano better, then accidentally witnesses a murder."
         },
         {
           "answer": "Jab We Met",
-          "clue": "🚆 pink dress",
           "id": "R2Q7",
           "movie": "Jab We Met",
-          "prompt": "Picture — a train window, a pink dress and a suitcase, no face, no title",
-          "image": "images/picture-round/jab-we-met.jpg"
+          "prompt": "A depressed businessman meets a girl who never stops talking on a train, and she accidentally fixes his whole life."
         },
         {
           "answer": "Dangal",
-          "clue": "🤼 medals",
           "id": "R2Q8",
           "movie": "Dangal",
-          "prompt": "Picture — a wrestling arena with gold medals, no faces, no title",
-          "image": "images/picture-round/dangal.jpg"
+          "prompt": "A father who couldn’t win gold himself trains his daughters to wrestle their way to it."
         },
         {
           "answer": "Bajrangi Bhaijaan",
-          "clue": "🧳 desert road",
           "id": "R2Q9",
           "movie": "Bajrangi Bhaijaan",
-          "prompt": "Picture — a suitcase on a desert road with a kite, no face, no title",
-          "image": "images/picture-round/bajrangi-bhaijaan.jpg"
+          "prompt": "A kind-hearted man takes a lost little girl across the border to Pakistan to get her home."
         },
         {
           "answer": "Dil Chahta Hai",
-          "clue": "🏖️🚗 Goa beach",
           "id": "R2Q10",
           "movie": "Dil Chahta Hai",
-          "prompt": "Picture — a vintage car and surfboards on a Goa beach at sunset, no faces, no title",
-          "image": "images/picture-round/dil-chahta-hai.jpg"
+          "prompt": "Three best friends in Goa slowly drift apart as love, work, and growing up get in the way."
         },
         {
           "answer": "Lagaan",
-          "clue": "🏏 cricket pitch",
           "id": "R2Q11",
           "movie": "Lagaan",
-          "prompt": "Picture — a cricket pitch, bat and ball in a village, no faces, no title",
-          "image": "images/picture-round/lagaan.jpg"
+          "prompt": "Villagers who have never played cricket challenge the British to a match to escape paying tax for three years."
         },
         {
           "answer": "Queen",
-          "clue": "🗼🧳 Paris",
           "id": "R2Q12",
           "movie": "Queen",
-          "prompt": "Picture — the Eiffel Tower and a colourful suitcase in Paris, no face, no title",
-          "image": "images/picture-round/queen.jpg"
+          "prompt": "A girl dumped just before her wedding goes on her honeymoon to Paris and Amsterdam alone, and has the time of her life."
         }
       ],
       "round": 2,
