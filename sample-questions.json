@@ -40,48 +40,38 @@
       "timeSeconds": 30
     },
     {
-      "instruction": "Guess the movie from the picture.",
-      "name": "Guess the Movie from the Picture",
+      "instruction": "Guess the movie from the one-line plot.",
+      "name": "Guess the Movie from the One-Line Plot",
       "questions": [
         {
           "answer": "Chennai Express",
-          "clue": "🚆 station",
           "id": "S2Q1",
           "movie": "Chennai Express",
-          "prompt": "Picture — a train arriving at a colourful south Indian station, no actors, no title",
-          "image": "images/picture-round/chennai-express.jpg"
+          "prompt": "A man on a train to Rameswaram gets pulled into a runaway bride’s family drama and a lot of fighting."
         },
         {
           "answer": "Hera Pheri",
-          "clue": "😂🏠 friends",
           "id": "S2Q2",
           "movie": "Hera Pheri",
-          "prompt": "Picture — an old Mumbai balcony with a vintage telephone, no faces, no title",
-          "image": "images/picture-round/hera-pheri.jpg"
+          "prompt": "Three broke roommates try to get rich quick with a kidnapping ransom scam that keeps going wrong."
         },
         {
           "answer": "Golmaal",
-          "clue": "😂🎭 comedy",
           "id": "S2Q3",
           "movie": "Golmaal",
-          "prompt": "Picture — a colourful, chaotic living room with four mismatched chairs, no faces, no title",
-          "image": "images/picture-round/golmaal.jpg"
+          "prompt": "Four jobless friends scam their way into a blind couple’s house and total chaos follows."
         },
         {
           "answer": "Barfi!",
-          "clue": "🎪🎈 circus",
           "id": "S2Q4",
           "movie": "Barfi!",
-          "prompt": "Picture — a bicycle and a colourful umbrella on a misty Darjeeling street, no face, no title",
-          "image": "images/picture-round/barfi.jpg"
+          "prompt": "A deaf-mute boy in Darjeeling falls in love, loses her, and finds love again with his childhood friend."
         },
         {
           "answer": "PK",
-          "clue": "📻👽 radio",
           "id": "S2Q5",
           "movie": "PK",
-          "prompt": "Picture — a transistor radio on a rock in the desert under a starry sky, no face, no title",
-          "image": "images/picture-round/pk.jpg"
+          "prompt": "An alien stranded on Earth loses his remote, then starts asking very awkward questions about religion."
         }
       ],
       "round": 2,
