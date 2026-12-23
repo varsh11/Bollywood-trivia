@@ -52,8 +52,8 @@ function nextQ(){
   else { S.phase='summary'; save(); go('#/summary'); }
 }
 async function loadData(){
-  if(!DATA.full){ DATA.full=await (await fetch(new URL('questions.json?v=5', location.href))).json(); }
-  if(!DATA.sample){ DATA.sample=await (await fetch(new URL('sample-questions.json?v=5', location.href))).json(); }
+  if(!DATA.full){ DATA.full=await (await fetch(new URL('questions.json?v=6', location.href))).json(); }
+  if(!DATA.sample){ DATA.sample=await (await fetch(new URL('sample-questions.json?v=6', location.href))).json(); }
 }
 function modeBadge(){
   const b=$('#modeBadge');
@@ -186,7 +186,7 @@ function renderCheat(){
   appEl.innerHTML=`<h1>Host Cheat Sheet</h1><p><span class="badge ${S.mode==='sample'?'sample':''}">${S.mode==='sample'?'SAMPLE MODE — sample Q&As only':'FULL GAME — main Q&As only'}</span> <span class="muted">Separate page · never on TV · print before the party if you like.</span></p>
   <div class="card"><h3>Teams</h3><p>${S.teams.map((t,i)=>`<span style="color:${COLOURS[i]}">●</span> <b>${esc(t.name)}</b> — ${esc(t.players)}`).join('<br>')}</p>${leaderboardHTML()}</div>
   <div class="card"><h3>Award log (newest first — tap Undo to reverse the last one)</h3><ul class="log">${S.log.length?S.log.map(l=>`<li>${esc(l.q)} · Round ${l.round} · ${esc(l.team)} · ${l.pts>0?'+':''}${l.pts} ${esc(l.note||'')}</li>`).join(''):'<li>No awards yet.</li>'}</ul><button class="ghost" id="undo2" type="button">Undo last award</button> <button class="ghost" id="printBtn" type="button">Print cheat sheet</button></div>
-  ${d.rounds.map(r=>`<div class="card"><h3>Round ${r.round} — ${esc(r.name)}</h3><ul class="log">${r.questions.map((q,qi)=>{ const idx=all.findIndex(x=>x.id===q.id); const isCur=idx===curIdx; return `<li style="${isCur?'background:#3d0a18;padding:6px;border-radius:8px':''}">${isCur?'<b>CURRENT → </b>':''}<b>${q.id}</b> — ${esc(q.prompt)}<br><b>Answer:</b> ${esc(q.answer)}${q.hint?` — ${esc(q.hint)}`:''}</li>`; }).join('')}</ul></div>`).join('')}
+  ${d.rounds.map(r=>`<div class="card"><h3>Round ${r.round} — ${esc(r.name)}</h3><ul class="log">${r.questions.map((q,qi)=>{ const idx=all.findIndex(x=>x.id===q.id); const isCur=idx===curIdx; return `<li style="${isCur?'background:#3d0a18;padding:6px;border-radius:8px':''}">${isCur?'<b>CURRENT → </b>':''}<b>${q.id}</b> — ${esc(q.prompt)}<br><b>Answer:</b> <span class="cheat-answer">${esc(q.answer)}</span>${q.hint?` — ${esc(q.hint)}`:''}</li>`; }).join('')}</ul></div>`).join('')}
   <div class="row"><button id="backBtn" type="button">Back to Game</button></div>`;
   $('#undo2').onclick=()=>undoLast();
   $('#printBtn').onclick=()=>window.print();
