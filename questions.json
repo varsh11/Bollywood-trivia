@@ -166,88 +166,88 @@
       "name": "Guess the Movie from Emojis",
       "questions": [
         {
-          "answer": "Taare Zameen Par",
+          "answer": "Singham",
           "hint": "A dyslexic boy finds his talent through art and a caring teacher",
           "id": "R3Q1",
-          "movie": "Taare Zameen Par",
-          "prompt": "👦 🎨 🏫 ❤️"
+          "movie": "Singham",
+          "prompt": "🦁 👮‍♂️ 💥"
         },
         {
-          "answer": "Swades",
+          "answer": "Dhoom",
           "hint": "A NASA scientist returns to his Indian village and brings electricity",
           "id": "R3Q2",
-          "movie": "Swades",
-          "prompt": "🇺🇸 ➡️ 🇮🇳 💡 🏡"
+          "movie": "Dhoom",
+          "prompt": "🏍️ 💨 💰 👮‍♂️"
         },
         {
-          "answer": "Rang De Basanti",
+          "answer": "Krrish",
           "hint": "College friends turn revolutionaries after a friend's death",
           "id": "R3Q3",
-          "movie": "Rang De Basanti",
-          "prompt": "🎓 🇮🇳 ✊ 🎬"
-        },
-        {
-          "answer": "Veer-Zaara",
-          "hint": "An Indian man waits 22 years in a Pakistani prison for love",
-          "id": "R3Q4",
-          "movie": "Veer-Zaara",
-          "prompt": "🇮🇳 ❤️ 🇵🇰 ⏳"
-        },
-        {
-          "answer": "Devdas",
-          "hint": "A man drinks himself away after losing his childhood love",
-          "id": "R3Q5",
-          "movie": "Devdas",
-          "prompt": "🍷 💔 👰 🏚️"
-        },
-        {
-          "answer": "Kal Ho Naa Ho",
-          "hint": "A dying man teaches a woman in New York to love and live",
-          "id": "R3Q6",
-          "movie": "Kal Ho Naa Ho",
-          "prompt": "🗽 ❤️ 😢 🎶"
-        },
-        {
-          "answer": "Yeh Jawaani Hai Deewani",
-          "hint": "Friends travel, fall in love, and reunite at a wedding",
-          "id": "R3Q7",
-          "movie": "Yeh Jawaani Hai Deewani",
-          "prompt": "👫 ✈️ 🏔️ 💍"
-        },
-        {
-          "answer": "Kahaani",
-          "hint": "A pregnant woman searches Kolkata for her missing husband",
-          "id": "R3Q8",
-          "movie": "Kahaani",
-          "prompt": "🤰 🔍 🏙️ 😱"
-        },
-        {
-          "answer": "Drishyam",
-          "hint": "A movie-buff father covers up a crime to protect his family",
-          "id": "R3Q9",
-          "movie": "Drishyam",
-          "prompt": "👨‍👩‍👧 🎬 👮 🔍"
+          "movie": "Krrish",
+          "prompt": "🦸‍♂️ 🎭 💪"
         },
         {
           "answer": "Baahubali",
-          "hint": "King, sword, kingdom, strength",
-          "id": "R3Q10",
+          "hint": "An Indian man waits 22 years in a Pakistani prison for love",
+          "id": "R3Q4",
           "movie": "Baahubali",
           "prompt": "👑 ⚔️ 🏰 💪 🦁"
         },
         {
+          "answer": "Bhool Bhulaiyaa",
+          "hint": "A man drinks himself away after losing his childhood love",
+          "id": "R3Q5",
+          "movie": "Bhool Bhulaiyaa",
+          "prompt": "👻 🏰 💃 😱"
+        },
+        {
+          "answer": "Sultan",
+          "hint": "A dying man teaches a woman in New York to love and live",
+          "id": "R3Q6",
+          "movie": "Sultan",
+          "prompt": "🤼‍♂️ 🥇 💔"
+        },
+        {
+          "answer": "Taare Zameen Par",
+          "hint": "Friends travel, fall in love, and reunite at a wedding",
+          "id": "R3Q7",
+          "movie": "Taare Zameen Par",
+          "prompt": "⭐ ⭐ 🌍 👦 🎨"
+        },
+        {
           "answer": "Zindagi Na Milegi Dobara",
-          "hint": "Road trip in Spain, friends, celebration",
-          "id": "R3Q11",
+          "hint": "A pregnant woman searches Kolkata for her missing husband",
+          "id": "R3Q8",
           "movie": "Zindagi Na Milegi Dobara",
-          "prompt": "🚗 🇪🇸 👬 🎉"
+          "prompt": "🚗 🇪🇸 🤿 🐂"
+        },
+        {
+          "answer": "Veer-Zaara",
+          "hint": "A movie-buff father covers up a crime to protect his family",
+          "id": "R3Q9",
+          "movie": "Veer-Zaara",
+          "prompt": "🇮🇳 ❤️ 🇵🇰 ⏳"
         },
         {
           "answer": "Bhaag Milkha Bhaag",
-          "hint": "The Flying Sikh runs for India after a painful past",
-          "id": "R3Q12",
+          "hint": "King, sword, kingdom, strength",
+          "id": "R3Q10",
           "movie": "Bhaag Milkha Bhaag",
           "prompt": "🏃 🇮🇳 🥇 😢"
+        },
+        {
+          "answer": "Toilet: Ek Prem Katha",
+          "hint": "Road trip in Spain, friends, celebration",
+          "id": "R3Q11",
+          "movie": "Toilet: Ek Prem Katha",
+          "prompt": "🚽 ❤️ 🏠"
+        },
+        {
+          "answer": "Jodhaa Akbar",
+          "hint": "The Flying Sikh runs for India after a painful past",
+          "id": "R3Q12",
+          "movie": "Jodhaa Akbar",
+          "prompt": "👑 👸 🤴 ⚔️"
         }
       ],
       "round": 3,
