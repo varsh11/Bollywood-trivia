@@ -50,3 +50,4 @@ th{color:var(--gold2)}
 .log{font-size:15px;line-height:1.6}
 .log li{margin:6px 0}
 @media print{header.topbar .actions,button{display:none!important}body{background:#fff;color:#000}.card{border:1px solid #000;box-shadow:none}}
+.cheat-answer{background:#ff8c1a;color:#1a0505;font-weight:900;padding:2px 8px;border-radius:6px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
