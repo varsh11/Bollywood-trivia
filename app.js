@@ -52,8 +52,8 @@ function nextQ(){
   else { S.phase='summary'; save(); go('#/summary'); }
 }
 async function loadData(){
-  if(!DATA.full){ DATA.full=await (await fetch(new URL('questions.json?v=6', location.href))).json(); }
-  if(!DATA.sample){ DATA.sample=await (await fetch(new URL('sample-questions.json?v=6', location.href))).json(); }
+  if(!DATA.full){ DATA.full=await (await fetch(new URL('questions.json?v=7', location.href))).json(); }
+  if(!DATA.sample){ DATA.sample=await (await fetch(new URL('sample-questions.json?v=7', location.href))).json(); }
 }
 function modeBadge(){
   const b=$('#modeBadge');
