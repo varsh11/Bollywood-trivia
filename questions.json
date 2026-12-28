@@ -1,356 +1,1718 @@
 {
-  "mode": "full",
-  "rounds": [
+ "title": "Bollywood Trivia Night — Question Bank",
+ "version": 2,
+ "rounds": [
+  {
+   "round": 1,
+   "name": "Finish the Dialogue",
+   "instruction": "Finish the line. First half is on screen — shout the second half.",
+   "timeSeconds": 30,
+   "questions": [
     {
-      "instruction": "Finish the line. First half is on screen — shout the second half.",
-      "name": "Finish the Dialogue",
-      "questions": [
-        {
-          "answer": "…ek din, ek din zaroor aayenge",
-          "id": "R1Q1",
-          "movie": "Karan Arjun",
-          "prompt": "“Mere Karan Arjun aayenge…”"
-        },
-        {
-          "answer": "…khush hua",
-          "id": "R1Q2",
-          "movie": "Mr. India",
-          "prompt": "“Mogambo…”"
-        },
-        {
-          "answer": "…jo main nahi bolta woh main definitely karta hoon",
-          "id": "R1Q3",
-          "movie": "Rowdy Rathore",
-          "prompt": "“Jo main bolta hoon woh main karta hoon…”"
-        },
-        {
-          "answer": "…toh main khud ki bhi nahi sunta",
-          "id": "R1Q4",
-          "movie": "Wanted",
-          "prompt": "“Ek baar jo maine commitment kar di…”"
-        },
-        {
-          "answer": "Mere paas maa hai",
-          "id": "R1Q5",
-          "movie": "Deewaar",
-          "prompt": "“Mere paas bangla hai, gaadi hai, bank balance hai, tumhare paas kya hai?”"
-        },
-        {
-          "answer": "…lambi nahi",
-          "id": "R1Q6",
-          "movie": "Anand",
-          "prompt": "“Babumoshai, zindagi badi honi chahiye…”"
-        },
-        {
-          "answer": "…namumkin hai",
-          "id": "R1Q7",
-          "movie": "Don",
-          "prompt": "“Don ko pakadna mushkil hi nahi…”"
-        },
-        {
-          "answer": "…mere dost",
-          "id": "R1Q8",
-          "movie": "Om Shanti Om",
-          "prompt": "“Picture abhi baaki hai…”"
-        },
-        {
-          "answer": "…Anthony Gonsalves",
-          "id": "R1Q9",
-          "movie": "Amar Akbar Anthony",
-          "prompt": "“Mera naam hai…”"
-        },
-        {
-          "answer": "…nahi mila, my lord",
-          "id": "R1Q10",
-          "movie": "Damini",
-          "prompt": "“Tareekh pe tareekh, tareekh pe tareekh, tareekh pe tareekh milti rahi hai, lekin insaaf…”"
-        },
-        {
-          "answer": "…mark idhar hai",
-          "id": "R1Q11",
-          "movie": "Andaz Apna Apna",
-          "prompt": "“Teja main hoon…”"
-        },
-        {
-          "answer": "…Shahenshah",
-          "id": "R1Q12",
-          "movie": "Shahenshah",
-          "prompt": "“Rishte mein to hum tumhare baap lagte hain, naam hai…”"
-        }
-      ],
-      "round": 1,
-      "timeSeconds": 30
+     "id": "R1Q1",
+     "answer": "…samjho marr gaya",
+     "difficulty": "easy",
+     "movie": "Sholay",
+     "prompt": "Jo darr gaya…"
     },
     {
-      "instruction": "Guess the movie from the one-line plot.",
-      "name": "Guess the Movie from the One-Line Plot",
-      "questions": [
-        {
-          "answer": "Sholay",
-          "id": "R2Q1",
-          "movie": "Sholay",
-          "prompt": "A retired policeman with no arms hires two crooks to catch the bandit who ruined his family."
-        },
-        {
-          "answer": "Dilwale Dulhania Le Jayenge",
-          "id": "R2Q2",
-          "movie": "Dilwale Dulhania Le Jayenge",
-          "prompt": "A boy falls in love on a Europe trip, then follows the girl to Punjab to win over her very strict father instead of just eloping."
-        },
-        {
-          "answer": "3 Idiots",
-          "id": "R2Q3",
-          "movie": "3 Idiots",
-          "prompt": "Three engineering students question the whole education system, mostly by following the one friend who actually enjoys learning."
-        },
-        {
-          "answer": "Chak De! India",
-          "id": "R2Q4",
-          "movie": "Chak De! India",
-          "prompt": "A disgraced hockey captain redeems himself by coaching the women’s team nobody believed in."
-        },
-        {
-          "answer": "Munna Bhai M.B.B.S.",
-          "id": "R2Q5",
-          "movie": "Munna Bhai M.B.B.S.",
-          "prompt": "A Mumbai goon fakes being a doctor to impress his parents, then actually joins medical college and hugs everyone better."
-        },
-        {
-          "answer": "Andhadhun",
-          "id": "R2Q6",
-          "movie": "Andhadhun",
-          "prompt": "A man fakes being blind to play the piano better, then accidentally witnesses a murder."
-        },
-        {
-          "answer": "Jab We Met",
-          "id": "R2Q7",
-          "movie": "Jab We Met",
-          "prompt": "A depressed businessman meets a girl who never stops talking on a train, and she accidentally fixes his whole life."
-        },
-        {
-          "answer": "Dangal",
-          "id": "R2Q8",
-          "movie": "Dangal",
-          "prompt": "A father who couldn’t win gold himself trains his daughters to wrestle their way to it."
-        },
-        {
-          "answer": "Bajrangi Bhaijaan",
-          "id": "R2Q9",
-          "movie": "Bajrangi Bhaijaan",
-          "prompt": "A kind-hearted man takes a lost little girl across the border to Pakistan to get her home."
-        },
-        {
-          "answer": "Dil Chahta Hai",
-          "id": "R2Q10",
-          "movie": "Dil Chahta Hai",
-          "prompt": "Three best friends in Goa slowly drift apart as love, work, and growing up get in the way."
-        },
-        {
-          "answer": "Lagaan",
-          "id": "R2Q11",
-          "movie": "Lagaan",
-          "prompt": "Villagers who have never played cricket challenge the British to a match to escape paying tax for three years."
-        },
-        {
-          "answer": "Queen",
-          "id": "R2Q12",
-          "movie": "Queen",
-          "prompt": "A girl dumped just before her wedding goes on her honeymoon to Paris and Amsterdam alone, and has the time of her life."
-        }
-      ],
-      "round": 2,
-      "timeSeconds": 30
+     "id": "R1Q2",
+     "answer": "…khush hua",
+     "difficulty": "easy",
+     "movie": "Mr. India",
+     "prompt": "Mogambo…"
     },
     {
-      "instruction": "Guess the movie from the emojis.",
-      "name": "Guess the Movie from Emojis",
-      "questions": [
-        {
-          "answer": "Singham",
-          "hint": "A dyslexic boy finds his talent through art and a caring teacher",
-          "id": "R3Q1",
-          "movie": "Singham",
-          "prompt": "🦁 👮‍♂️ 💥"
-        },
-        {
-          "answer": "Dhoom",
-          "hint": "A NASA scientist returns to his Indian village and brings electricity",
-          "id": "R3Q2",
-          "movie": "Dhoom",
-          "prompt": "🏍️ 💨 💰 👮‍♂️"
-        },
-        {
-          "answer": "Krrish",
-          "hint": "College friends turn revolutionaries after a friend's death",
-          "id": "R3Q3",
-          "movie": "Krrish",
-          "prompt": "🦸‍♂️ 🎭 💪"
-        },
-        {
-          "answer": "Baahubali",
-          "hint": "An Indian man waits 22 years in a Pakistani prison for love",
-          "id": "R3Q4",
-          "movie": "Baahubali",
-          "prompt": "👑 ⚔️ 🏰 💪 🦁"
-        },
-        {
-          "answer": "Bhool Bhulaiyaa",
-          "hint": "A man drinks himself away after losing his childhood love",
-          "id": "R3Q5",
-          "movie": "Bhool Bhulaiyaa",
-          "prompt": "👻 🏰 💃 😱"
-        },
-        {
-          "answer": "Sultan",
-          "hint": "A dying man teaches a woman in New York to love and live",
-          "id": "R3Q6",
-          "movie": "Sultan",
-          "prompt": "🤼‍♂️ 🥇 💔"
-        },
-        {
-          "answer": "Taare Zameen Par",
-          "hint": "Friends travel, fall in love, and reunite at a wedding",
-          "id": "R3Q7",
-          "movie": "Taare Zameen Par",
-          "prompt": "⭐ ⭐ 🌍 👦 🎨"
-        },
-        {
-          "answer": "Zindagi Na Milegi Dobara",
-          "hint": "A pregnant woman searches Kolkata for her missing husband",
-          "id": "R3Q8",
-          "movie": "Zindagi Na Milegi Dobara",
-          "prompt": "🚗 🇪🇸 🤿 🐂"
-        },
-        {
-          "answer": "Ek Tha Tiger",
-          "hint": "A movie-buff father covers up a crime to protect his family",
-          "id": "R3Q9",
-          "movie": "Ek Tha Tiger",
-          "prompt": "🐯 🕵️‍♂️ ❤️ 💥"
-        },
-        {
-          "answer": "Bhaag Milkha Bhaag",
-          "hint": "King, sword, kingdom, strength",
-          "id": "R3Q10",
-          "movie": "Bhaag Milkha Bhaag",
-          "prompt": "🏃 🇮🇳 🥇 😢"
-        },
-        {
-          "answer": "Toilet: Ek Prem Katha",
-          "hint": "Road trip in Spain, friends, celebration",
-          "id": "R3Q11",
-          "movie": "Toilet: Ek Prem Katha",
-          "prompt": "🚽 ❤️ 🏠"
-        },
-        {
-          "answer": "Dabangg",
-          "hint": "The Flying Sikh runs for India after a painful past",
-          "id": "R3Q12",
-          "movie": "Dabangg",
-          "prompt": "🕶️ 👮‍♂️ 💃 🎶"
-        }
-      ],
-      "round": 3,
-      "timeSeconds": 30
+     "id": "R1Q3",
+     "answer": "…ek din, ek din zaroor aayenge",
+     "difficulty": "easy",
+     "movie": "Karan Arjun",
+     "prompt": "Mere Karan Arjun aayenge…"
     },
     {
-      "instruction": "Shout first. Right answer +1, wrong answer −1.",
-      "name": "Rapid Fire Buzzer",
-      "questions": [
-        {
-          "answer": "Anurag Kashyap",
-          "id": "R4Q1",
-          "prompt": "Director of Gangs of Wasseypur?",
-          "movie": "Gangs of Wasseypur"
-        },
-        {
-          "answer": "Ranbir Kapoor",
-          "id": "R4Q2",
-          "prompt": "Who played the singer Jordan in Rockstar?",
-          "movie": "Rockstar"
-        },
-        {
-          "answer": "Ranveer Singh",
-          "id": "R4Q3",
-          "prompt": "Who played Alauddin Khilji in Padmaavat?",
-          "movie": "Padmaavat"
-        },
-        {
-          "answer": "Uri: The Surgical Strike",
-          "id": "R4Q4",
-          "prompt": "Which 2019 film is based on the Uri attack?",
-          "movie": "Uri: The Surgical Strike"
-        },
-        {
-          "answer": "Slumdog Millionaire",
-          "id": "R4Q5",
-          "prompt": "Which film won 8 Academy Awards in 2009?",
-          "movie": "Slumdog Millionaire"
-        },
-        {
-          "answer": "Sanjay Leela Bhansali",
-          "id": "R4Q6",
-          "prompt": "Who directed Black (2005)?",
-          "movie": "Black"
-        },
-        {
-          "answer": "Abhishek Bachchan",
-          "id": "R4Q7",
-          "prompt": "Who played the lead in Guru (2007)?",
-          "movie": "Guru"
-        },
-        {
-          "answer": "Irrfan Khan",
-          "id": "R4Q8",
-          "prompt": "Which actor played Paan Singh Tomar?",
-          "movie": "Paan Singh Tomar"
-        },
-        {
-          "answer": "Maine Pyar Kiya (1989)",
-          "id": "R4Q9",
-          "prompt": "Salman Khan's debut as a lead hero?",
-          "movie": "Maine Pyar Kiya"
-        },
-        {
-          "answer": "Gauri Shinde",
-          "id": "R4Q10",
-          "prompt": "Who directed English Vinglish?",
-          "movie": "English Vinglish"
-        },
-        {
-          "answer": "Kabhi Khushi Kabhie Gham",
-          "id": "R4Q11",
-          "prompt": "What does K3G stand for?",
-          "movie": "Kabhi Khushi Kabhie Gham"
-        },
-        {
-          "answer": "Stree",
-          "id": "R4Q12",
-          "prompt": "Which 2018 horror-comedy is set in Chanderi?",
-          "movie": "Stree"
-        }
-      ],
-      "round": 4,
-      "timeSeconds": 10
+     "id": "R1Q4",
+     "answer": "…toh main khud ki bhi nahi sunta",
+     "difficulty": "easy",
+     "movie": "Wanted",
+     "prompt": "Ek baar jo maine commitment kar di…"
+    },
+    {
+     "id": "R1Q5",
+     "answer": "…namumkin hai",
+     "difficulty": "easy",
+     "movie": "Don",
+     "prompt": "Don ko pakadna mushkil hi nahi…"
+    },
+    {
+     "id": "R1Q6",
+     "answer": "…tum nahi samjhoge",
+     "difficulty": "easy",
+     "movie": "Kuch Kuch Hota Hai",
+     "prompt": "Kuch kuch hota hai Rahul…"
+    },
+    {
+     "id": "R1Q7",
+     "answer": "…aisi chhoti chhoti baatein hoti rehti hain",
+     "difficulty": "easy",
+     "movie": "Dilwale Dulhania Le Jayenge",
+     "prompt": "Bade bade deshon mein…"
+    },
+    {
+     "id": "R1Q8",
+     "answer": "…mere paas maa hai",
+     "difficulty": "easy",
+     "movie": "Deewaar",
+     "prompt": "Mere paas gaadi hai, bangla hai, paisa hai, tumhare paas kya hai…"
+    },
+    {
+     "id": "R1Q9",
+     "answer": "…lambi nahi",
+     "difficulty": "easy",
+     "movie": "Anand",
+     "prompt": "Babumoshai, zindagi badi honi chahiye…"
+    },
+    {
+     "id": "R1Q10",
+     "answer": "…mere dost",
+     "difficulty": "easy",
+     "movie": "Om Shanti Om",
+     "prompt": "Picture abhi baaki hai…"
+    },
+    {
+     "id": "R1Q11",
+     "answer": "…naam hai Shahenshah",
+     "difficulty": "easy",
+     "movie": "Shahenshah",
+     "prompt": "Rishtey mein toh hum tumhare baap lagte hain…"
+    },
+    {
+     "id": "R1Q12",
+     "answer": "…aur jo main nahi bolta, woh main definitely karta hoon",
+     "difficulty": "easy",
+     "movie": "Rowdy Rathore",
+     "prompt": "Jo main bolta hoon woh main karta hoon…"
+    },
+    {
+     "id": "R1Q13",
+     "answer": "…no sorry, no thank you",
+     "difficulty": "easy",
+     "movie": "Maine Pyar Kiya",
+     "prompt": "Dosti mein…"
+    },
+    {
+     "id": "R1Q14",
+     "answer": "…pyaar se lagta hai",
+     "difficulty": "easy",
+     "movie": "Dabangg",
+     "prompt": "Thappad se darr nahi lagta sahab…"
+    },
+    {
+     "id": "R1Q15",
+     "answer": "…baap se baat kar",
+     "difficulty": "easy",
+     "movie": "Jawan",
+     "prompt": "Bete ko haath lagane se pehle…"
+    },
+    {
+     "id": "R1Q16",
+     "answer": "…high sir",
+     "difficulty": "easy",
+     "movie": "Uri: The Surgical Strike",
+     "prompt": "How's the josh…"
+    },
+    {
+     "id": "R1Q17",
+     "answer": "…dil mein aata hoon, samajh mein nahi",
+     "difficulty": "easy",
+     "movie": "Kick",
+     "prompt": "Mere baare mein itna mat sochna…"
+    },
+    {
+     "id": "R1Q18",
+     "answer": "…aur haar ke jeetne wale ko baazigar kehte hain",
+     "difficulty": "easy",
+     "movie": "Baazigar",
+     "prompt": "Kabhi kabhi kuch jeetne ke liye kuch haarna padta hai…"
+    },
+    {
+     "id": "R1Q19",
+     "answer": "…chhoron se kam hai ke",
+     "difficulty": "easy",
+     "movie": "Dangal",
+     "prompt": "Mhari chhoriyan…"
+    },
+    {
+     "id": "R1Q20",
+     "answer": "…bas rukna nahi chahta",
+     "difficulty": "easy",
+     "movie": "Yeh Jawaani Hai Deewani",
+     "prompt": "Main udna chahta hoon, daudna chahta hoon, girna bhi chahta hoon…"
+    },
+    {
+     "id": "R1Q21",
+     "answer": "…lekin dost first aa jaye toh zyada dukh hota hai",
+     "difficulty": "medium",
+     "movie": "3 Idiots",
+     "prompt": "Dost fail ho jaye toh dukh hota hai…"
+    },
+    {
+     "id": "R1Q22",
+     "answer": "…mark idhar hai",
+     "difficulty": "medium",
+     "movie": "Andaz Apna Apna",
+     "prompt": "Teja main hoon…"
+    },
+    {
+     "id": "R1Q23",
+     "answer": "…tareekh pe tareekh milti rahi hai, lekin insaaf nahi mila",
+     "difficulty": "medium",
+     "movie": "Damini",
+     "prompt": "Tareekh pe tareekh…"
+    },
+    {
+     "id": "R1Q24",
+     "answer": "…inhe ponch dalo",
+     "difficulty": "medium",
+     "movie": "Amar Prem",
+     "prompt": "Pushpa, I hate tears…"
+    },
+    {
+     "id": "R1Q25",
+     "answer": "…Olympic ka race ho, ya police ka case ho",
+     "difficulty": "medium",
+     "movie": "Amar Akbar Anthony",
+     "prompt": "Aisa toh aadmi life mein doich time bhagta hai…"
+    },
+    {
+     "id": "R1Q26",
+     "answer": "…mere ko nahi re, in dono ko utha le",
+     "difficulty": "medium",
+     "movie": "Hera Pheri",
+     "prompt": "Utha le re baba, utha le…"
+    },
+    {
+     "id": "R1Q27",
+     "answer": "…aur dhande se bada koi dharm nahi hota",
+     "difficulty": "medium",
+     "movie": "Raees",
+     "prompt": "Ammi jaan kehti thi, koi dhandha chhota nahi hota…"
+    },
+    {
+     "id": "R1Q28",
+     "answer": "…ki mujh par koi ehsaan na karna",
+     "difficulty": "medium",
+     "movie": "Bodyguard",
+     "prompt": "Mujh par ek ehsaan karna…"
+    },
+    {
+     "id": "R1Q29",
+     "answer": "…jab woh marr chuka ho",
+     "difficulty": "medium",
+     "movie": "Zindagi Na Milegi Dobara",
+     "prompt": "Insaan ko dibbe mein sirf tab hona chahiye…"
+    },
+    {
+     "id": "R1Q30",
+     "answer": "…yeh is gurukul ke teen stambh hain",
+     "difficulty": "medium",
+     "movie": "Mohabbatein",
+     "prompt": "Parampara, pratishtha, anushasan…"
+    },
+    {
+     "id": "R1Q31",
+     "answer": "…who is he?",
+     "difficulty": "medium",
+     "movie": "Kabhi Khushi Kabhie Gham",
+     "prompt": "Kaun hai woh jisne dobara mudke mujhe nahi dekha…"
+    },
+    {
+     "id": "R1Q32",
+     "answer": "…ek jo ho raha hai hone do, bardaasht karte jao, ya phir zimmedari uthao use badalne ki",
+     "difficulty": "medium",
+     "movie": "Rang De Basanti",
+     "prompt": "Zindagi jeene ke do hi tareeke hote hain…"
+    },
+    {
+     "id": "R1Q33",
+     "answer": "…sirf dene ka",
+     "difficulty": "medium",
+     "movie": "Munna Bhai M.B.B.S.",
+     "prompt": "Tension nahi lene ka…"
+    },
+    {
+     "id": "R1Q34",
+     "answer": "…na ho payega",
+     "difficulty": "medium",
+     "movie": "Gangs of Wasseypur",
+     "prompt": "Beta, tumse…"
+    },
+    {
+     "id": "R1Q35",
+     "answer": "…suna hoga",
+     "difficulty": "medium",
+     "movie": "Dil To Pagal Hai",
+     "prompt": "Rahul, naam toh…"
+    },
+    {
+     "id": "R1Q36",
+     "answer": "…jab tak tum khud se na haar jao",
+     "difficulty": "medium",
+     "movie": "Sultan",
+     "prompt": "Koi tumhe tab tak nahi hara sakta…"
+    },
+    {
+     "id": "R1Q37",
+     "answer": "…ek din Uday bhai ko meri kisi baat par gussa aa gaya aur unhone meri taang tod kar mere haath mein de di",
+     "difficulty": "medium",
+     "movie": "Welcome",
+     "prompt": "Meri ek taang nakli hai, main hockey ka bahut bada khiladi tha…"
+    },
+    {
+     "id": "R1Q38",
+     "answer": "…maa ka naam Suhasini Chauhan, gaon Mandwa",
+     "difficulty": "medium",
+     "movie": "Agneepath",
+     "prompt": "Naam Vijay Chauhan, baap ka naam Dinanath Chauhan…"
+    },
+    {
+     "id": "R1Q39",
+     "answer": "…main toh peeta hoon ki bas saans le sakun",
+     "difficulty": "medium",
+     "movie": "Devdas",
+     "prompt": "Kaun kambakht bardaasht karne ko peeta hai…"
+    },
+    {
+     "id": "R1Q40",
+     "answer": "…aaj ek dua aur maang lo, aaj ek aansu aur pee lo, aaj ek zindagi aur jee lo",
+     "difficulty": "medium",
+     "movie": "Kal Ho Naa Ho",
+     "prompt": "Aaj ek hasi aur baant lo…"
+    },
+    {
+     "id": "R1Q41",
+     "answer": "…pure pachas hazaar",
+     "difficulty": "hard",
+     "movie": "Sholay",
+     "prompt": "Arre o Sambha, kitna inaam rakhe hai sarkar hum par…"
+    },
+    {
+     "id": "R1Q42",
+     "answer": "…paise nahi uthata",
+     "difficulty": "hard",
+     "movie": "Deewaar",
+     "prompt": "Main aaj bhi phenke hue…"
+    },
+    {
+     "id": "R1Q43",
+     "answer": "…use na aap badal sakte hain, na main",
+     "difficulty": "hard",
+     "movie": "Anand",
+     "prompt": "Zindagi aur maut upar wale ke haath hai jahanpanah…"
+    },
+    {
+     "id": "R1Q44",
+     "answer": "…use log Shahenshah kehte hain",
+     "difficulty": "hard",
+     "movie": "Shahenshah",
+     "prompt": "Andheri raaton mein sunsan raahon par ek masiha nikalta hai…"
+    },
+    {
+     "id": "R1Q45",
+     "answer": "…aankhen nikaal ke gotiyan khelta hoon main",
+     "difficulty": "hard",
+     "movie": "Andaz Apna Apna",
+     "prompt": "Crime Master Gogo naam hai mera…"
+    },
+    {
+     "id": "R1Q46",
+     "answer": "…yeh police station hai, tumhare baap ka ghar nahi",
+     "difficulty": "hard",
+     "movie": "Damini",
+     "prompt": "Jab tak baithne ko na kaha jaye, khade raho…"
+    },
+    {
+     "id": "R1Q47",
+     "answer": "…toh main use kabhi pyaar kar hi nahi sakta",
+     "difficulty": "hard",
+     "movie": "Kuch Kuch Hota Hai",
+     "prompt": "Pyaar dosti hai, agar woh meri sabse achhi dost nahi ban sakti…"
+    },
+    {
+     "id": "R1Q48",
+     "answer": "…toh poori kayanaat use tumse milane ki koshish mein lag jaati hai",
+     "difficulty": "hard",
+     "movie": "Om Shanti Om",
+     "prompt": "Kehte hain agar kisi cheez ko dil se chaho…"
+    },
+    {
+     "id": "R1Q49",
+     "answer": "…kaamyabi toh saali jhak maar ke peeche bhagegi",
+     "difficulty": "hard",
+     "movie": "3 Idiots",
+     "prompt": "Kaabil bano, kaabil…"
+    },
+    {
+     "id": "R1Q50",
+     "answer": "…arey life mein thoda bahut keema pav bhi hona chahiye na",
+     "difficulty": "hard",
+     "movie": "Yeh Jawaani Hai Deewani",
+     "prompt": "Shaadi is dal chawal for pachaas saal till you die…"
+    },
+    {
+     "id": "R1Q51",
+     "answer": "…khuli tijori ki tarah hoti hai",
+     "difficulty": "hard",
+     "movie": "Jab We Met",
+     "prompt": "Akeli ladki…"
+    },
+    {
+     "id": "R1Q52",
+     "answer": "…aur dusre se apni izzat bachata hai",
+     "difficulty": "hard",
+     "movie": "Gangs of Wasseypur",
+     "prompt": "Yeh Wasseypur hai, yahan kabootar bhi ek pankh se udta hai…"
+    },
+    {
+     "id": "R1Q53",
+     "answer": "…chhora laave ya chhori",
+     "difficulty": "hard",
+     "movie": "Dangal",
+     "prompt": "Gold toh gold hota hai…"
+    },
+    {
+     "id": "R1Q54",
+     "answer": "…aur marega bhi",
+     "difficulty": "hard",
+     "movie": "Uri: The Surgical Strike",
+     "prompt": "Yeh naya Hindustan hai, yeh ghar mein ghusega bhi…"
+    },
+    {
+     "id": "R1Q55",
+     "answer": "…aaj tumne keh diya haweli chhod do, ek din aayega jab woh kahenge duniya hi chhod do",
+     "difficulty": "hard",
+     "movie": "Devdas",
+     "prompt": "Babuji ne kaha gaon chhod do, sabne kaha Paro ko chhod do, Paro ne kaha sharab chhod do…"
+    },
+    {
+     "id": "R1Q56",
+     "answer": "…mushkil hota hai",
+     "difficulty": "hard",
+     "movie": "Dil Chahta Hai",
+     "prompt": "Perfection ko improve karna…"
+    },
+    {
+     "id": "R1Q57",
+     "answer": "…use perfect banana padta hai",
+     "difficulty": "hard",
+     "movie": "Rang De Basanti",
+     "prompt": "Koi bhi desh perfect nahi hota…"
+    },
+    {
+     "id": "R1Q58",
+     "answer": "…lekin yeh zaroor maanta hoon ki hum mein woh taakat hai, woh kaabiliyat hai ki hum apne desh ko mahaan bana sakein",
+     "difficulty": "hard",
+     "movie": "Swades",
+     "prompt": "Main nahi maanta ki hamara desh duniya ka sabse mahaan desh hai…"
+    },
+    {
+     "id": "R1Q59",
+     "answer": "…auron ke rishton ki tarah yeh do logon mein nahi bantti, sirf mera haq hai ispe",
+     "difficulty": "hard",
+     "movie": "Ae Dil Hai Mushkil",
+     "prompt": "Ek tarfa pyaar ki taakat hi kuch aur hoti hai…"
+    },
+    {
+     "id": "R1Q60",
+     "answer": "…toh mehmaan nawazi ke liye Pathaan toh aayega, aur pataakhe bhi layega",
+     "difficulty": "hard",
+     "movie": "Pathaan",
+     "prompt": "Party Pathaan ke ghar par rakhoge…"
     }
-  ],
-  "tieBreaker": [
+   ]
+  },
+  {
+   "round": 2,
+   "name": "Guess the Movie from the One-Line Plot",
+   "instruction": "Guess the movie from the one-line plot.",
+   "timeSeconds": 30,
+   "questions": [
     {
-      "movie": "Sholay",
-      "year": 1975
+     "id": "R2Q1",
+     "answer": "Sholay",
+     "difficulty": "easy",
+     "movie": "Sholay",
+     "prompt": "A retired cop with no arms hires two small-time crooks to catch the dacoit who ruined his life, and somehow a water tank becomes a marriage proposal spot."
     },
     {
-      "movie": "Dilwale Dulhania Le Jayenge",
-      "year": 1995
+     "id": "R2Q2",
+     "answer": "Dilwale Dulhania Le Jayenge",
+     "difficulty": "easy",
+     "movie": "Dilwale Dulhania Le Jayenge",
+     "prompt": "A guy follows his holiday fling to Punjab and refuses to elope, insisting her very strict dad must happily hand her over instead."
     },
     {
-      "movie": "Lagaan",
-      "year": 2001
+     "id": "R2Q3",
+     "answer": "3 Idiots",
+     "difficulty": "easy",
+     "movie": "3 Idiots",
+     "prompt": "Two engineering graduates hunt for their vanished roommate while remembering how he beat the system by actually enjoying learning."
     },
     {
-      "movie": "3 Idiots",
-      "year": 2009
+     "id": "R2Q4",
+     "answer": "Chak De! India",
+     "difficulty": "easy",
+     "movie": "Chak De! India",
+     "prompt": "A disgraced hockey captain coaches a bickering women's national team that nobody believes in, armed mostly with a whistle and a speech."
+    },
+    {
+     "id": "R2Q5",
+     "answer": "Munna Bhai M.B.B.S.",
+     "difficulty": "easy",
+     "movie": "Munna Bhai M.B.B.S.",
+     "prompt": "A Mumbai goon fakes his way into medical college to impress his dad and accidentally becomes the most humane person in the hospital."
+    },
+    {
+     "id": "R2Q6",
+     "answer": "Dangal",
+     "difficulty": "easy",
+     "movie": "Dangal",
+     "prompt": "A former wrestler who wanted a son trains his daughters in a mud pit at dawn until the whole country is cheering for them."
+    },
+    {
+     "id": "R2Q7",
+     "answer": "Bajrangi Bhaijaan",
+     "difficulty": "easy",
+     "movie": "Bajrangi Bhaijaan",
+     "prompt": "A kind-hearted man sneaks a mute little girl across the border to Pakistan to reunite her with her parents, with zero plan and full confidence."
+    },
+    {
+     "id": "R2Q8",
+     "answer": "Jab We Met",
+     "difficulty": "easy",
+     "movie": "Jab We Met",
+     "prompt": "A depressed businessman misses his train thanks to a non-stop talker, and her runaway-bride detour fixes both their love lives."
+    },
+    {
+     "id": "R2Q9",
+     "answer": "Lagaan",
+     "difficulty": "easy",
+     "movie": "Lagaan",
+     "prompt": "Villagers who have never held a bat bet a year's levy against British officers in a cricket match, learning the rules as they go."
+    },
+    {
+     "id": "R2Q10",
+     "answer": "Queen",
+     "difficulty": "easy",
+     "movie": "Queen",
+     "prompt": "Dumped right before her wedding, a shy Delhi girl takes her honeymoon to Paris and Amsterdam completely solo and comes back a new person."
+    },
+    {
+     "id": "R2Q11",
+     "answer": "Chennai Express",
+     "difficulty": "easy",
+     "movie": "Chennai Express",
+     "prompt": "A man boards the wrong train south, falls for a girl whose family would happily bury him, and survives several very large relatives."
+    },
+    {
+     "id": "R2Q12",
+     "answer": "Hera Pheri",
+     "difficulty": "easy",
+     "movie": "Hera Pheri",
+     "prompt": "Three broke men get a wrong-number call about a kidnapping ransom and decide this is finally their business opportunity."
+    },
+    {
+     "id": "R2Q13",
+     "answer": "Golmaal: Fun Unlimited",
+     "difficulty": "easy",
+     "movie": "Golmaal: Fun Unlimited",
+     "prompt": "Four blind men who can actually see perfectly run a scam, hide from a gangster, and lie their way through total chaos."
+    },
+    {
+     "id": "R2Q14",
+     "answer": "PK",
+     "difficulty": "easy",
+     "movie": "PK",
+     "prompt": "A naked alien loses the remote that can take him home and starts asking religious leaders some extremely awkward questions."
+    },
+    {
+     "id": "R2Q15",
+     "answer": "Kuch Kuch Hota Hai",
+     "difficulty": "easy",
+     "movie": "Kuch Kuch Hota Hai",
+     "prompt": "A college charmer ignores his tomboy best friend, marries someone else, and years later his little daughter tries to fix his love life."
+    },
+    {
+     "id": "R2Q16",
+     "answer": "Kabhi Khushi Kabhie Gham...",
+     "difficulty": "easy",
+     "movie": "Kabhi Khushi Kabhie Gham...",
+     "prompt": "A rich patriarch disowns his son for marrying below his status, so the younger brother spends years scheming to reunite the family."
+    },
+    {
+     "id": "R2Q17",
+     "answer": "Dhoom",
+     "difficulty": "easy",
+     "movie": "Dhoom",
+     "prompt": "A cop chases a stylish biker gang that robs banks on superbikes and somehow makes traffic laws look optional."
+    },
+    {
+     "id": "R2Q18",
+     "answer": "Krrish",
+     "difficulty": "easy",
+     "movie": "Krrish",
+     "prompt": "A boy with superpowers grows up hiding them, then puts on a mask to save the dad he thought was gone forever."
+    },
+    {
+     "id": "R2Q19",
+     "answer": "Stree",
+     "difficulty": "easy",
+     "movie": "Stree",
+     "prompt": "In a small town, men hide indoors at night and paint 'come tomorrow' on their doors because a ghost in a sari keeps calling their names."
+    },
+    {
+     "id": "R2Q20",
+     "answer": "Baahubali: The Beginning",
+     "difficulty": "easy",
+     "movie": "Baahubali: The Beginning",
+     "prompt": "A ridiculously strong young man climbs a giant waterfall, discovers he is royalty, and learns a tyrant stole his kingdom."
+    },
+    {
+     "id": "R2Q21",
+     "answer": "Andhadhun",
+     "difficulty": "medium",
+     "movie": "Andhadhun",
+     "prompt": "A pianist who pretends he cannot see witnesses a murder, and every attempt to stay out of trouble digs him in deeper."
+    },
+    {
+     "id": "R2Q22",
+     "answer": "Dil Chahta Hai",
+     "difficulty": "medium",
+     "movie": "Dil Chahta Hai",
+     "prompt": "Three inseparable friends take a Goa trip, then grow up, fall out over love and money, and have to find their way back."
+    },
+    {
+     "id": "R2Q23",
+     "answer": "Barfi!",
+     "difficulty": "medium",
+     "movie": "Barfi!",
+     "prompt": "A deaf-mute charmer in Darjeeling loves a girl whose mind works like a child's, while a heartbroken fiancee complicates everything."
+    },
+    {
+     "id": "R2Q24",
+     "answer": "Veer-Zaara",
+     "difficulty": "medium",
+     "movie": "Veer-Zaara",
+     "prompt": "An Indian pilot spends 22 years in a Pakistani prison for a love he met during one rescue mission, while she waits across the border."
+    },
+    {
+     "id": "R2Q25",
+     "answer": "Kal Ho Naa Ho",
+     "difficulty": "medium",
+     "movie": "Kal Ho Naa Ho",
+     "prompt": "A terminally ill charmer moves in with his best friend and secretly matchmakes her with another man before his time runs out."
+    },
+    {
+     "id": "R2Q26",
+     "answer": "Devdas",
+     "difficulty": "medium",
+     "movie": "Devdas",
+     "prompt": "A rich young man loses the love of his life to an arranged marriage and drinks himself into ruin while a courtesan loves him anyway."
+    },
+    {
+     "id": "R2Q27",
+     "answer": "Rang De Basanti",
+     "difficulty": "medium",
+     "movie": "Rang De Basanti",
+     "prompt": "Students cast as freedom fighters in a documentary start taking the role seriously after their pilot friend dies in a faulty jet."
+    },
+    {
+     "id": "R2Q28",
+     "answer": "Swades",
+     "difficulty": "medium",
+     "movie": "Swades",
+     "prompt": "A NASA scientist visits his village to fetch his nanny and ends up building them electricity and a reason to stay."
+    },
+    {
+     "id": "R2Q29",
+     "answer": "Taare Zameen Par",
+     "difficulty": "medium",
+     "movie": "Taare Zameen Par",
+     "prompt": "A boy who cannot read is sent to boarding school as a failure, until an art teacher spots the dyslexia everyone missed."
+    },
+    {
+     "id": "R2Q30",
+     "answer": "Zindagi Na Milegi Dobara",
+     "difficulty": "medium",
+     "movie": "Zindagi Na Milegi Dobara",
+     "prompt": "Three friends take a bachelor road trip through Spain involving skydiving, deep-sea diving, and running with bulls to face their fears."
+    },
+    {
+     "id": "R2Q31",
+     "answer": "Yeh Jawaani Hai Deewani",
+     "difficulty": "medium",
+     "movie": "Yeh Jawaani Hai Deewani",
+     "prompt": "A studious girl joins a Himalayan trek with the cool crowd, then meets the same charmer again years later at a wedding in France."
+    },
+    {
+     "id": "R2Q32",
+     "answer": "Kahaani",
+     "difficulty": "medium",
+     "movie": "Kahaani",
+     "prompt": "A heavily pregnant widow arrives in Kolkata searching for her missing husband, and nobody believes he ever existed."
+    },
+    {
+     "id": "R2Q33",
+     "answer": "Drishyam",
+     "difficulty": "medium",
+     "movie": "Drishyam",
+     "prompt": "A cable operator uses everything he learned from movies to build his family an alibi after a boy goes missing at their house."
+    },
+    {
+     "id": "R2Q34",
+     "answer": "Sultan",
+     "difficulty": "medium",
+     "movie": "Sultan",
+     "prompt": "An arrogant wrestler loses his career, his love, and his fitness, then fights his way back through mixed martial arts."
+    },
+    {
+     "id": "R2Q35",
+     "answer": "Kabir Singh",
+     "difficulty": "medium",
+     "movie": "Kabir Singh",
+     "prompt": "A brilliant surgeon spirals into alcohol and rage after the love of his life is forced to marry someone else."
+    },
+    {
+     "id": "R2Q36",
+     "answer": "Uri: The Surgical Strike",
+     "difficulty": "medium",
+     "movie": "Uri: The Surgical Strike",
+     "prompt": "After terrorists attack an army camp, a team of commandos crosses the border at night for a covert retaliation raid."
+    },
+    {
+     "id": "R2Q37",
+     "answer": "Raazi",
+     "difficulty": "medium",
+     "movie": "Raazi",
+     "prompt": "A young Indian spy marries into a Pakistani military family and sends home secrets while trying not to get caught."
+    },
+    {
+     "id": "R2Q38",
+     "answer": "Sanju",
+     "difficulty": "medium",
+     "movie": "Sanju",
+     "prompt": "A Bollywood star's life of drugs, guns, jail, and a legendary father gets retold with a lot of self-aware humour."
+    },
+    {
+     "id": "R2Q39",
+     "answer": "Andaz Apna Apna",
+     "difficulty": "medium",
+     "movie": "Andaz Apna Apna",
+     "prompt": "Two unemployed slackers compete to marry a rich heiress while twin crime lords and a stolen diamond ruin everyone's plans."
+    },
+    {
+     "id": "R2Q40",
+     "answer": "Hum Aapke Hain Koun..!",
+     "difficulty": "medium",
+     "movie": "Hum Aapke Hain Koun..!",
+     "prompt": "Two families bond over a big fat wedding, a very clever dog, and a tragedy that nearly forces the wrong couple together."
+    },
+    {
+     "id": "R2Q41",
+     "answer": "Mughal-e-Azam",
+     "difficulty": "hard",
+     "movie": "Mughal-e-Azam",
+     "prompt": "A prince falls for a court dancer, and an emperor tries to bury their love under duty, pride, and one very famous tomb-side legend."
+    },
+    {
+     "id": "R2Q42",
+     "answer": "Mother India",
+     "difficulty": "hard",
+     "movie": "Mother India",
+     "prompt": "A widowed farmer raises her sons through famine and debt, then must choose between her child and her village's honour."
+    },
+    {
+     "id": "R2Q43",
+     "answer": "Guide",
+     "difficulty": "hard",
+     "movie": "Guide",
+     "prompt": "A tour escort helps a dancer leave her marriage and become a star, then ruins himself and finds peace in prison."
+    },
+    {
+     "id": "R2Q44",
+     "answer": "Anand",
+     "difficulty": "hard",
+     "movie": "Anand",
+     "prompt": "A terminally ill man who laughs at everything teaches his gloomy doctor friend how to actually live before it is too late."
+    },
+    {
+     "id": "R2Q45",
+     "answer": "Deewaar",
+     "difficulty": "hard",
+     "movie": "Deewaar",
+     "prompt": "Two brothers raised in poverty end up on opposite sides of the law, one a cop and one a smuggling kingpin."
+    },
+    {
+     "id": "R2Q46",
+     "answer": "Mr. India",
+     "difficulty": "hard",
+     "movie": "Mr. India",
+     "prompt": "A kind-hearted man finds a bracelet that makes him invisible and uses it to fight a villain who wants to rule the country."
+    },
+    {
+     "id": "R2Q47",
+     "answer": "Baazigar",
+     "difficulty": "hard",
+     "movie": "Baazigar",
+     "prompt": "A man charms his way into a rich family, murders his way to their fortune, and frames everyone who gets in his way."
+    },
+    {
+     "id": "R2Q48",
+     "answer": "Darr",
+     "difficulty": "hard",
+     "movie": "Darr",
+     "prompt": "An obsessed admirer stalks a singer, terrorises her husband, and turns a honeymoon in Switzerland into a nightmare."
+    },
+    {
+     "id": "R2Q49",
+     "answer": "Article 15",
+     "difficulty": "hard",
+     "movie": "Article 15",
+     "prompt": "A city-bred police officer investigates the deaths of three girls in a village where caste decides whose life matters."
+    },
+    {
+     "id": "R2Q50",
+     "answer": "Gangs of Wasseypur",
+     "difficulty": "hard",
+     "movie": "Gangs of Wasseypur",
+     "prompt": "Rival families in a coal town feud, scheme, and shoot their way through decades of revenge."
+    },
+    {
+     "id": "R2Q51",
+     "answer": "Rockstar",
+     "difficulty": "hard",
+     "movie": "Rockstar",
+     "prompt": "A sheltered Delhi boy is told heartbreak will make him a great musician, so he chases a girl and accidentally gets exactly that."
+    },
+    {
+     "id": "R2Q52",
+     "answer": "Tamasha",
+     "difficulty": "hard",
+     "movie": "Tamasha",
+     "prompt": "A storyteller and a free-spirited girl keep meeting across years and cities, never quite syncing their versions of love."
+    },
+    {
+     "id": "R2Q53",
+     "answer": "English Vinglish",
+     "difficulty": "hard",
+     "movie": "English Vinglish",
+     "prompt": "A homemaker tired of being mocked by her family secretly takes language classes in New York and gives a speech that silences them."
+    },
+    {
+     "id": "R2Q54",
+     "answer": "Piku",
+     "difficulty": "hard",
+     "movie": "Piku",
+     "prompt": "A constipated elderly father, his architect daughter, and a trip to Kolkata turn bowel movements into a whole family drama."
+    },
+    {
+     "id": "R2Q55",
+     "answer": "Badhaai Ho",
+     "difficulty": "hard",
+     "movie": "Badhaai Ho",
+     "prompt": "A middle-aged couple discovers they are expecting a baby at the same time as their grown son, and the whole family panics."
+    },
+    {
+     "id": "R2Q56",
+     "answer": "12th Fail",
+     "difficulty": "hard",
+     "movie": "12th Fail",
+     "prompt": "A boy from a poor family who keeps not passing his exams refuses to give up on becoming a police officer."
+    },
+    {
+     "id": "R2Q57",
+     "answer": "A Wednesday!",
+     "difficulty": "hard",
+     "movie": "A Wednesday!",
+     "prompt": "An ordinary retiree plants bombs around Mumbai and phones the police commissioner with demands, all before lunch."
+    },
+    {
+     "id": "R2Q58",
+     "answer": "Special 26",
+     "difficulty": "hard",
+     "movie": "Special 26",
+     "prompt": "A team of conmen poses as income-tax officers and raids rich people's homes, until the real officers start hunting them."
+    },
+    {
+     "id": "R2Q59",
+     "answer": "Masaan",
+     "difficulty": "hard",
+     "movie": "Masaan",
+     "prompt": "In Varanasi, a young man who works at the cremation ghats and a girl from a lower caste fall in love under heavy family pressure."
+    },
+    {
+     "id": "R2Q60",
+     "answer": "Newton",
+     "difficulty": "hard",
+     "movie": "Newton",
+     "prompt": "A government clerk is sent to run elections in a Maoist-affected jungle village where almost nobody shows up to vote."
     }
-  ],
-  "title": "Bollywood Trivia Night — Full Game"
+   ]
+  },
+  {
+   "round": 3,
+   "name": "Guess the Movie from Emojis",
+   "instruction": "Guess the movie from the emojis.",
+   "timeSeconds": 30,
+   "questions": [
+    {
+     "id": "R3Q1",
+     "prompt": "🦁 👮‍♂️ 💥",
+     "answer": "Singham",
+     "movie": "Singham",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q2",
+     "prompt": "🏍️ 💨 💰 👮‍♂️",
+     "answer": "Dhoom",
+     "movie": "Dhoom",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q3",
+     "prompt": "🦸‍♂️ 🎭 💪",
+     "answer": "Krrish",
+     "movie": "Krrish",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q4",
+     "prompt": "👑 ⚔️ 🏰 💪 🦁",
+     "answer": "Baahubali",
+     "movie": "Baahubali",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q5",
+     "prompt": "👻 🏰 💃 😱",
+     "answer": "Bhool Bhulaiyaa",
+     "movie": "Bhool Bhulaiyaa",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q6",
+     "prompt": "🤼‍♂️ 🥇 💔",
+     "answer": "Sultan",
+     "movie": "Sultan",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q7",
+     "prompt": "⭐ ⭐ 🌍 👦 🎨",
+     "answer": "Taare Zameen Par",
+     "movie": "Taare Zameen Par",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q8",
+     "prompt": "🐯 🕵️‍♂️ ❤️ 💥",
+     "answer": "Ek Tha Tiger",
+     "movie": "Ek Tha Tiger",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q9",
+     "prompt": "🕶️ 👮‍♂️ 💃 🎶",
+     "answer": "Dabangg",
+     "movie": "Dabangg",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q10",
+     "prompt": "🚆 💃 ❤️",
+     "answer": "Chennai Express",
+     "movie": "Chennai Express",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q11",
+     "prompt": "👽 📻 🤔",
+     "answer": "PK",
+     "movie": "PK",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q12",
+     "prompt": "👨‍👩‍👧‍👦 💍 🎉",
+     "answer": "Hum Aapke Hain Koun",
+     "movie": "Hum Aapke Hain Koun",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q13",
+     "prompt": "🎬 🌟 💃",
+     "answer": "Om Shanti Om",
+     "movie": "Om Shanti Om",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q14",
+     "prompt": "🎓 🤪 🤪 🤪",
+     "answer": "3 Idiots",
+     "movie": "3 Idiots",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q15",
+     "prompt": "🔥 🔥 👬 🐴",
+     "answer": "Sholay",
+     "movie": "Sholay",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q16",
+     "prompt": "🤼‍♀️ 🤼‍♀️ 🥇 👨",
+     "answer": "Dangal",
+     "movie": "Dangal",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q17",
+     "prompt": "🏏 🌾 🇬🇧 💰",
+     "answer": "Lagaan",
+     "movie": "Lagaan",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q18",
+     "prompt": "🩺 🤗 👨‍⚕️ 😂",
+     "answer": "Munna Bhai MBBS",
+     "movie": "Munna Bhai MBBS",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q19",
+     "prompt": "🚆 🇨🇭 ❤️ 👩",
+     "answer": "Dilwale Dulhania Le Jayenge",
+     "movie": "Dilwale Dulhania Le Jayenge",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q20",
+     "prompt": "😊 😢 👨‍👩‍👦 🏠",
+     "answer": "Kabhi Khushi Kabhie Gham",
+     "movie": "Kabhi Khushi Kabhie Gham",
+     "difficulty": "easy"
+    },
+    {
+     "id": "R3Q21",
+     "prompt": "🚗 🇪🇸 🤿 🐂",
+     "answer": "Zindagi Na Milegi Dobara",
+     "movie": "Zindagi Na Milegi Dobara",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q22",
+     "prompt": "🏃 🇮🇳 🥇 😢",
+     "answer": "Bhaag Milkha Bhaag",
+     "movie": "Bhaag Milkha Bhaag",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q23",
+     "prompt": "🚽 ❤️ 🏠",
+     "answer": "Toilet: Ek Prem Katha",
+     "movie": "Toilet: Ek Prem Katha",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q24",
+     "prompt": "📞 💰 🤥 🏠 😂",
+     "answer": "Hera Pheri",
+     "movie": "Hera Pheri",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q25",
+     "prompt": "🏑 🇮🇳 👩 👩",
+     "answer": "Chak De! India",
+     "movie": "Chak De! India",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q26",
+     "prompt": "🚆 💃 😄 🗺️",
+     "answer": "Jab We Met",
+     "movie": "Jab We Met",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q27",
+     "prompt": "👑 🗼 ✈️ 💃",
+     "answer": "Queen",
+     "movie": "Queen",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q28",
+     "prompt": "🍬 🤫 👂 ❤️",
+     "answer": "Barfi!",
+     "movie": "Barfi!",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q29",
+     "prompt": "🙏 👧 🇵🇰 🐒",
+     "answer": "Bajrangi Bhaijaan",
+     "movie": "Bajrangi Bhaijaan",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q30",
+     "prompt": "👳‍♂️ 👑 😂 🦁",
+     "answer": "Singh Is Kinng",
+     "movie": "Singh Is Kinng",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q31",
+     "prompt": "🎨 🧡 🇮🇳 🎓",
+     "answer": "Rang De Basanti",
+     "movie": "Rang De Basanti",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q32",
+     "prompt": "🇮🇳 ❤️ 🇵🇰 ⛓️",
+     "answer": "Veer-Zaara",
+     "movie": "Veer-Zaara",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q33",
+     "prompt": "⏰ ❤️ 😢 🌆",
+     "answer": "Kal Ho Naa Ho",
+     "movie": "Kal Ho Naa Ho",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q34",
+     "prompt": "🍾 💔 💃 😢",
+     "answer": "Devdas",
+     "movie": "Devdas",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q35",
+     "prompt": "🔄 😂 👬 👬",
+     "answer": "Golmaal",
+     "movie": "Golmaal",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q36",
+     "prompt": "🏠 🏠 🏠 😂",
+     "answer": "Housefull",
+     "movie": "Housefull",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q37",
+     "prompt": "🐺 🔫 🩸 👨",
+     "answer": "Animal",
+     "movie": "Animal",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q38",
+     "prompt": "👻 👩 🌙 😱",
+     "answer": "Stree",
+     "movie": "Stree",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q39",
+     "prompt": "👑 🔥 🏰 ⚔️",
+     "answer": "Padmaavat",
+     "movie": "Padmaavat",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q40",
+     "prompt": "🔱 🔥 🏹 💥",
+     "answer": "Brahmastra",
+     "movie": "Brahmastra",
+     "difficulty": "medium"
+    },
+    {
+     "id": "R3Q41",
+     "prompt": "📖 🤰 🔍 🌆",
+     "answer": "Kahaani",
+     "movie": "Kahaani",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q42",
+     "prompt": "👀 👨‍👩‍👧 📺 🔍",
+     "answer": "Drishyam",
+     "movie": "Drishyam",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q43",
+     "prompt": "🎹 🕶️ 🦯 🔪",
+     "answer": "Andhadhun",
+     "movie": "Andhadhun",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q44",
+     "prompt": "🌍 🏠 🇮🇳 💡",
+     "answer": "Swades",
+     "movie": "Swades",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q45",
+     "prompt": "❤️ 🎨 👬 🧑",
+     "answer": "Dil Chahta Hai",
+     "movie": "Dil Chahta Hai",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q46",
+     "prompt": "🙏 😂 🔫 👬",
+     "answer": "Welcome",
+     "movie": "Welcome",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q47",
+     "prompt": "🦵 💥 🎭 🦸‍♂️",
+     "answer": "Kick",
+     "movie": "Kick",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q48",
+     "prompt": "🛡️ 💪 👩 ❤️",
+     "answer": "Bodyguard",
+     "movie": "Bodyguard",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q49",
+     "prompt": "🪖 👴 👦 🚆",
+     "answer": "Jawan",
+     "movie": "Jawan",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q50",
+     "prompt": "🇮🇳 💥 🪖 🌙",
+     "answer": "Uri: The Surgical Strike",
+     "movie": "Uri: The Surgical Strike",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q51",
+     "prompt": "🕵️‍♀️ 🇵🇰 💍 📻",
+     "answer": "Raazi",
+     "movie": "Raazi",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q52",
+     "prompt": "1️⃣ 5️⃣ ⚖️ 👮‍♂️",
+     "answer": "Article 15",
+     "movie": "Article 15",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q53",
+     "prompt": "🩺 💔 🍾 😡",
+     "answer": "Kabir Singh",
+     "movie": "Kabir Singh",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q54",
+     "prompt": "3️⃣ 0️⃣ 🎓 📚 🧑‍🏫",
+     "answer": "Super 30",
+     "movie": "Super 30",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q55",
+     "prompt": "🧡 ⚔️ 🪖 🏰",
+     "answer": "Kesari",
+     "movie": "Kesari",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q56",
+     "prompt": "🚀 🇮🇳 👩‍🔬 🔴",
+     "answer": "Mission Mangal",
+     "movie": "Mission Mangal",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q57",
+     "prompt": "🦁 👑 🪖 🇮🇳",
+     "answer": "Shershaah",
+     "movie": "Shershaah",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q58",
+     "prompt": "1️⃣ 2️⃣ ❌ 📚 👮‍♂️",
+     "answer": "12th Fail",
+     "movie": "12th Fail",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q59",
+     "prompt": "🇬🇧 🗣️ 👩 🍬",
+     "answer": "English Vinglish",
+     "movie": "English Vinglish",
+     "difficulty": "hard"
+    },
+    {
+     "id": "R3Q60",
+     "prompt": "🇮🇳 👻 🕶️ 🎩",
+     "answer": "Mr. India",
+     "movie": "Mr. India",
+     "difficulty": "hard"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "name": "Rapid Fire Buzzer",
+   "instruction": "Shout first. Right answer +1, wrong answer −1.",
+   "timeSeconds": 10,
+   "questions": [
+    {
+     "id": "R4Q1",
+     "answer": "Kabhi Khushi Kabhie Gham...",
+     "difficulty": "easy",
+     "movie": "Kabhi Khushi Kabhie Gham...",
+     "prompt": "What is the full form of K3G?"
+    },
+    {
+     "id": "R4Q2",
+     "answer": "Ranbir Kapoor",
+     "difficulty": "easy",
+     "movie": "Rockstar",
+     "prompt": "Who played Jordan in Rockstar?"
+    },
+    {
+     "id": "R4Q3",
+     "answer": "Ranveer Singh",
+     "difficulty": "easy",
+     "movie": "Padmaavat",
+     "prompt": "Who played Alauddin Khilji in Padmaavat?"
+    },
+    {
+     "id": "R4Q4",
+     "answer": "Uri: The Surgical Strike",
+     "difficulty": "easy",
+     "movie": "Uri: The Surgical Strike",
+     "prompt": "Which film made 'How's the josh?' famous?"
+    },
+    {
+     "id": "R4Q5",
+     "answer": "8",
+     "difficulty": "easy",
+     "movie": "Slumdog Millionaire",
+     "prompt": "How many Oscars did Slumdog Millionaire win?"
+    },
+    {
+     "id": "R4Q6",
+     "answer": "Chanderi",
+     "difficulty": "easy",
+     "movie": "Stree",
+     "prompt": "In which town is Stree set?"
+    },
+    {
+     "id": "R4Q7",
+     "answer": "Shah Rukh Khan",
+     "difficulty": "easy",
+     "movie": "",
+     "prompt": "Which actor is known as King Khan?"
+    },
+    {
+     "id": "R4Q8",
+     "answer": "Salman Khan",
+     "difficulty": "easy",
+     "movie": "",
+     "prompt": "Which actor is known as Bhaijaan?"
+    },
+    {
+     "id": "R4Q9",
+     "answer": "Aamir Khan",
+     "difficulty": "easy",
+     "movie": "3 Idiots",
+     "prompt": "Who played Rancho in 3 Idiots?"
+    },
+    {
+     "id": "R4Q10",
+     "answer": "Nitesh Tiwari",
+     "difficulty": "easy",
+     "movie": "Dangal",
+     "prompt": "Who directed Dangal?"
+    },
+    {
+     "id": "R4Q11",
+     "answer": "Mr. India",
+     "difficulty": "easy",
+     "movie": "Mr. India",
+     "prompt": "Which film features the villain Mogambo?"
+    },
+    {
+     "id": "R4Q12",
+     "answer": "Amjad Khan",
+     "difficulty": "easy",
+     "movie": "Sholay",
+     "prompt": "Who played Gabbar Singh in Sholay?"
+    },
+    {
+     "id": "R4Q13",
+     "answer": "Kareena Kapoor Khan",
+     "difficulty": "easy",
+     "movie": "Jab We Met",
+     "prompt": "Who played Geet in Jab We Met?"
+    },
+    {
+     "id": "R4Q14",
+     "answer": "Hrithik Roshan",
+     "difficulty": "easy",
+     "movie": "",
+     "prompt": "Which actor is known as the Greek God of Bollywood?"
+    },
+    {
+     "id": "R4Q15",
+     "answer": "Ashutosh Gowariker",
+     "difficulty": "easy",
+     "movie": "Lagaan",
+     "prompt": "Who directed Lagaan?"
+    },
+    {
+     "id": "R4Q16",
+     "answer": "Dilwale Dulhania Le Jayenge",
+     "difficulty": "easy",
+     "movie": "Dilwale Dulhania Le Jayenge",
+     "prompt": "What is the full form of DDLJ?"
+    },
+    {
+     "id": "R4Q17",
+     "answer": "Sanjay Dutt",
+     "difficulty": "easy",
+     "movie": "Munna Bhai M.B.B.S.",
+     "prompt": "Who played Munna Bhai in Munna Bhai M.B.B.S.?"
+    },
+    {
+     "id": "R4Q18",
+     "answer": "Paresh Rawal",
+     "difficulty": "easy",
+     "movie": "Hera Pheri",
+     "prompt": "Who played Baburao in Hera Pheri?"
+    },
+    {
+     "id": "R4Q19",
+     "answer": "Amitabh Bachchan",
+     "difficulty": "easy",
+     "movie": "",
+     "prompt": "Which actor is known as Big B?"
+    },
+    {
+     "id": "R4Q20",
+     "answer": "Farhan Akhtar",
+     "difficulty": "easy",
+     "movie": "Dil Chahta Hai",
+     "prompt": "Who directed Dil Chahta Hai?"
+    },
+    {
+     "id": "R4Q21",
+     "answer": "Anurag Kashyap",
+     "difficulty": "medium",
+     "movie": "Gangs of Wasseypur",
+     "prompt": "Who directed Gangs of Wasseypur?"
+    },
+    {
+     "id": "R4Q22",
+     "answer": "Sanjay Leela Bhansali",
+     "difficulty": "medium",
+     "movie": "Black",
+     "prompt": "Who directed Black?"
+    },
+    {
+     "id": "R4Q23",
+     "answer": "Abhishek Bachchan",
+     "difficulty": "medium",
+     "movie": "Guru",
+     "prompt": "Who played the lead role in Guru?"
+    },
+    {
+     "id": "R4Q24",
+     "answer": "Irrfan Khan",
+     "difficulty": "medium",
+     "movie": "Paan Singh Tomar",
+     "prompt": "Who played the title role in Paan Singh Tomar?"
+    },
+    {
+     "id": "R4Q25",
+     "answer": "Maine Pyar Kiya",
+     "difficulty": "medium",
+     "movie": "Maine Pyar Kiya",
+     "prompt": "In which film did Salman Khan make his lead-role debut?"
+    },
+    {
+     "id": "R4Q26",
+     "answer": "Gauri Shinde",
+     "difficulty": "medium",
+     "movie": "English Vinglish",
+     "prompt": "Who directed English Vinglish?"
+    },
+    {
+     "id": "R4Q27",
+     "answer": "Vikas Bahl",
+     "difficulty": "medium",
+     "movie": "Queen",
+     "prompt": "Who directed Queen?"
+    },
+    {
+     "id": "R4Q28",
+     "answer": "Alia Bhatt",
+     "difficulty": "medium",
+     "movie": "Raazi",
+     "prompt": "Who played Sehmat in Raazi?"
+    },
+    {
+     "id": "R4Q29",
+     "answer": "Sriram Raghavan",
+     "difficulty": "medium",
+     "movie": "Andhadhun",
+     "prompt": "Who directed Andhadhun?"
+    },
+    {
+     "id": "R4Q30",
+     "answer": "Ranveer Singh",
+     "difficulty": "medium",
+     "movie": "Gully Boy",
+     "prompt": "Who played Murad in Gully Boy?"
+    },
+    {
+     "id": "R4Q31",
+     "answer": "Vishal Bhardwaj",
+     "difficulty": "medium",
+     "movie": "Haider",
+     "prompt": "Who directed Haider?"
+    },
+    {
+     "id": "R4Q32",
+     "answer": "Vidya Balan",
+     "difficulty": "medium",
+     "movie": "Kahaani",
+     "prompt": "Who played Vidya Bagchi in Kahaani?"
+    },
+    {
+     "id": "R4Q33",
+     "answer": "Shoojit Sircar",
+     "difficulty": "medium",
+     "movie": "Piku",
+     "prompt": "Who directed Piku?"
+    },
+    {
+     "id": "R4Q34",
+     "answer": "Anurag Basu",
+     "difficulty": "medium",
+     "movie": "Barfi!",
+     "prompt": "Who directed Barfi!?"
+    },
+    {
+     "id": "R4Q35",
+     "answer": "Shakti Kapoor",
+     "difficulty": "medium",
+     "movie": "Andaz Apna Apna",
+     "prompt": "Who played Crime Master Gogo in Andaz Apna Apna?"
+    },
+    {
+     "id": "R4Q36",
+     "answer": "Ayan Mukerji",
+     "difficulty": "medium",
+     "movie": "Wake Up Sid",
+     "prompt": "Who directed Wake Up Sid?"
+    },
+    {
+     "id": "R4Q37",
+     "answer": "Vidhu Vinod Chopra",
+     "difficulty": "medium",
+     "movie": "12th Fail",
+     "prompt": "Who directed 12th Fail?"
+    },
+    {
+     "id": "R4Q38",
+     "answer": "Atlee",
+     "difficulty": "medium",
+     "movie": "Jawan",
+     "prompt": "Who directed Jawan?"
+    },
+    {
+     "id": "R4Q39",
+     "answer": "Sandeep Reddy Vanga",
+     "difficulty": "medium",
+     "movie": "Animal",
+     "prompt": "Who directed Animal?"
+    },
+    {
+     "id": "R4Q40",
+     "answer": "Deewana",
+     "difficulty": "medium",
+     "movie": "Deewana",
+     "prompt": "In which film did Shah Rukh Khan make his debut?"
+    },
+    {
+     "id": "R4Q41",
+     "answer": "Dadasaheb Phalke",
+     "difficulty": "hard",
+     "movie": "Raja Harishchandra",
+     "prompt": "Who directed Raja Harishchandra?"
+    },
+    {
+     "id": "R4Q42",
+     "answer": "Alam Ara",
+     "difficulty": "hard",
+     "movie": "Alam Ara",
+     "prompt": "Which was India's first talkie film?"
+    },
+    {
+     "id": "R4Q43",
+     "answer": "Mother India",
+     "difficulty": "hard",
+     "movie": "Mother India",
+     "prompt": "Which was India's first Oscar submission for Best Foreign Language Film?"
+    },
+    {
+     "id": "R4Q44",
+     "answer": "K. Asif",
+     "difficulty": "hard",
+     "movie": "Mughal-e-Azam",
+     "prompt": "Who directed Mughal-e-Azam?"
+    },
+    {
+     "id": "R4Q45",
+     "answer": "Guru Dutt",
+     "difficulty": "hard",
+     "movie": "Pyaasa",
+     "prompt": "Who directed Pyaasa?"
+    },
+    {
+     "id": "R4Q46",
+     "answer": "Vijay Anand",
+     "difficulty": "hard",
+     "movie": "Guide",
+     "prompt": "Who directed Guide?"
+    },
+    {
+     "id": "R4Q47",
+     "answer": "Hrishikesh Mukherjee",
+     "difficulty": "hard",
+     "movie": "Anand",
+     "prompt": "Who directed Anand?"
+    },
+    {
+     "id": "R4Q48",
+     "answer": "R. D. Burman",
+     "difficulty": "hard",
+     "movie": "Sholay",
+     "prompt": "Who composed the music for Sholay?"
+    },
+    {
+     "id": "R4Q49",
+     "answer": "Kishore Kumar",
+     "difficulty": "hard",
+     "movie": "Aradhana",
+     "prompt": "Who sang 'Mere Sapno Ki Rani'?"
+    },
+    {
+     "id": "R4Q50",
+     "answer": "Neeraj Ghaywan",
+     "difficulty": "hard",
+     "movie": "Masaan",
+     "prompt": "Who directed Masaan?"
+    },
+    {
+     "id": "R4Q51",
+     "answer": "Amit V. Masurkar",
+     "difficulty": "hard",
+     "movie": "Newton",
+     "prompt": "Who directed Newton?"
+    },
+    {
+     "id": "R4Q52",
+     "answer": "Mira Nair",
+     "difficulty": "hard",
+     "movie": "Salaam Bombay!",
+     "prompt": "Who directed Salaam Bombay!?"
+    },
+    {
+     "id": "R4Q53",
+     "answer": "Saket Chaudhary",
+     "difficulty": "hard",
+     "movie": "Hindi Medium",
+     "prompt": "Who directed Hindi Medium?"
+    },
+    {
+     "id": "R4Q54",
+     "answer": "Ashwiny Iyer Tiwari",
+     "difficulty": "hard",
+     "movie": "Bareilly Ki Barfi",
+     "prompt": "Who directed Bareilly Ki Barfi?"
+    },
+    {
+     "id": "R4Q55",
+     "answer": "Vikramaditya Motwane",
+     "difficulty": "hard",
+     "movie": "Trapped",
+     "prompt": "Who directed Trapped?"
+    },
+    {
+     "id": "R4Q56",
+     "answer": "Alankrita Shrivastava",
+     "difficulty": "hard",
+     "movie": "Lipstick Under My Burkha",
+     "prompt": "Who directed Lipstick Under My Burkha?"
+    },
+    {
+     "id": "R4Q57",
+     "answer": "Advait Chandan",
+     "difficulty": "hard",
+     "movie": "Secret Superstar",
+     "prompt": "Who directed Secret Superstar?"
+    },
+    {
+     "id": "R4Q58",
+     "answer": "Dilip Kumar",
+     "difficulty": "hard",
+     "movie": "Daag",
+     "prompt": "Who won the first Filmfare Award for Best Actor?"
+    },
+    {
+     "id": "R4Q59",
+     "answer": "Saat Hindustani",
+     "difficulty": "hard",
+     "movie": "Saat Hindustani",
+     "prompt": "In which film did Amitabh Bachchan make his debut?"
+    },
+    {
+     "id": "R4Q60",
+     "answer": "Meghna Gulzar",
+     "difficulty": "hard",
+     "movie": "Talvar",
+     "prompt": "Who directed Talvar?"
+    }
+   ]
+  }
+ ]
 }
