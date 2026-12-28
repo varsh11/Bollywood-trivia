@@ -14,7 +14,7 @@ Every game draws **fresh questions** from a 240-question bank (60 per round), so
 4. Read each question aloud (or let the room read the TV). Tap the team that got it right — you can award points *before* revealing the answer, then hit **Show Answer** whenever you're ready. Made a mistake? **Undo** fixes it.
 5. Keep the **Host Cheat Sheet** open on your phone (never on the TV) — it shows all answers for your drawn set, highlighted so you can spot them fast. You can also print it.
 
-**Game codes:** every game gets a 6-character code (shown on the setup screen). Share the code or the "Copy share link" URL and anyone can load the identical question set — great for rematches or playing along with friends in another city. The app also remembers questions you've already seen and deals you fresh ones next time.
+**Game codes:** every game gets a code like `Q-K7QX2M` (Quick Play) or `F-K7QX2M` (Full Game), shown on the setup screen — the prefix encodes the mode, so entering the code alone on any device loads the identical question set, no mode selection needed. You can also share the "Copy share link" URL (or paste a whole link into the code box). Great for rematches or playing along with friends in another city. The app also remembers questions you've already seen and deals you fresh ones next time.
 
 ## The rounds
 

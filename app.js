@@ -54,7 +54,28 @@ function drawGame(bank,mode,seed){
   return {seed,mode,rounds,tieBreaker};
 }
 function randomSeed(){const chars='ABCDEFGHJKMNPQRSTUVWXYZ23456789';let s='';for(let i=0;i<6;i++)s+=chars[Math.floor(Math.random()*chars.length)];return s;}
-if(typeof module!=='undefined'&&module.exports){module.exports={drawGame,hashSeed,mulberry32,quotas,ROUND_META};}
+/* Game codes encode the mode: Q-XXXXXX = Quick Play, F-XXXXXX = Full Game.
+   Entering the code alone must reproduce the exact set on any device —
+   a plain 6-char code (pre-v2.1) falls back to the mode the user selected. */
+function gameCode(mode,seed){return (mode==='quick'?'Q-':'F-')+seed;}
+function parseGameCode(input,fallbackMode){
+  if(!input)return null;
+  let str=String(input).trim();
+  const urlSeed=str.match(/[?&#]seed=([^&\s]+)/i); // pasted share link
+  if(urlSeed){
+    const inner=parseGameCode(decodeURIComponent(urlSeed[1]),null);
+    const urlMode=str.match(/[?&#]mode=(quick|full)/i);
+    if(inner)return {seed:inner.seed,mode:inner.mode||(urlMode?urlMode[1].toLowerCase():(fallbackMode||'full'))};
+    return null;
+  }
+  str=str.toUpperCase().replace(/[\s]/g,'');
+  let m=str.match(/^([QF])[-_]?([A-Z0-9]{6})$/);
+  if(m)return {seed:m[2],mode:m[1]==='Q'?'quick':'full'};
+  m=str.match(/^([A-Z0-9]{6})$/);
+  if(m)return {seed:m[1],mode:fallbackMode==='quick'?'quick':fallbackMode==='full'?'full':null};
+  return null;
+}
+if(typeof module!=='undefined'&&module.exports){module.exports={drawGame,hashSeed,mulberry32,quotas,ROUND_META,gameCode,parseGameCode};}
 
 /* ---------- state ---------- */
 function key(mode){return 'btv2-'+mode;}
@@ -124,7 +145,7 @@ function modeBadge(){
   const b=$('#modeBadge');if(!b)return;
   if(S.phase==='home'){b.style.display='none';return;}
   b.style.display='';b.className='badge'+(S.mode==='quick'?' sample':'');
-  b.textContent=modeLabel()+(S.seed?' · Code '+S.seed:'');
+  b.textContent=modeLabel()+(S.seed?' · Code '+gameCode(S.mode,S.seed):'');
 }
 function leaderboardHTML(){
   const rows=sortedTeams().map((r,idx)=>`<tr><td>${idx+1}</td><td><span style="color:${COLOURS[r.i]}">●</span> ${esc(r.t.name)}<br><span class="muted">${esc(r.t.players)}</span></td><td>${S.scores[r.i]?.[1]||0}</td><td>${S.scores[r.i]?.[2]||0}</td><td>${S.scores[r.i]?.[3]||0}</td><td>${S.scores[r.i]?.[4]||0}</td><td><b>${r.total}</b></td></tr>`).join('');
@@ -140,23 +161,28 @@ function renderHome(){
     <div class="card"><h2>Quick Play</h2><p>5 questions per round · 20 total · about 20 minutes.<br><span class="muted">Perfect for a first game or a smaller group.</span></p><button id="quickBtn" type="button">Play Quick Play</button></div>
     <div class="card"><h2>Full Game</h2><p>12 questions per round · 48 total · about 45–55 minutes.<br><span class="muted">The complete trivia night experience.</span></p><button id="fullBtn" type="button">Play Full Game</button></div>
   </div>
-  <div class="card" style="margin-top:18px"><h3>Have a game code?</h3><p class="muted">A friend shared a code with you? Enter it to play the exact same set of questions.</p>
-  <div class="row"><input id="seedInput" placeholder="e.g. K7QX2M" style="max-width:220px;text-transform:uppercase"><select id="seedMode" style="max-width:180px"><option value="full">Full Game</option><option value="quick">Quick Play</option></select><button id="seedBtn" class="ghost" type="button">Load Game</button></div></div>
+  <div class="card" style="margin-top:18px"><h3>Have a game code?</h3><p class="muted">A friend shared a code with you? Enter it to play the exact same set of questions — the code itself knows whether it's Quick Play (Q-…) or Full Game (F-…), and you can also paste the whole share link. The dropdown is only for old plain codes without a Q-/F- prefix.</p>
+  <div class="row"><input id="seedInput" placeholder="e.g. Q-K7QX2M" style="max-width:260px;text-transform:uppercase"><select id="seedMode" style="max-width:180px" title="Only used for old plain codes without a Q-/F- prefix"><option value="full">Full Game</option><option value="quick">Quick Play</option></select><button id="seedBtn" class="ghost" type="button">Load Game</button></div>
+  <p id="seedError" class="muted" style="color:#fda4af;display:none">That code doesn't look right — it should look like Q-K7QX2M or F-K7QX2M (or paste the full share link).</p></div>
   <p class="muted" style="margin-top:18px">Rounds: 1 Finish the Dialogue · 2 Guess the Movie from the One-Line Plot · 3 Guess the Movie from Emojis · 4 Rapid Fire Buzzer (+1 correct, −1 wrong). Put this screen on your TV; keep the Host Cheat Sheet on your phone.</p>`;
   $('#quickBtn').onclick=()=>newGame('quick');
   $('#fullBtn').onclick=()=>newGame('full');
-  $('#seedBtn').onclick=()=>{const code=$('#seedInput').value.trim().toUpperCase();if(code)newGame($('#seedMode').value,code);};
+  const loadCode=()=>{const parsed=parseGameCode($('#seedInput').value,$('#seedMode').value);
+    if(!parsed){$('#seedError').style.display='';return;}
+    newGame(parsed.mode,parsed.seed);};
+  $('#seedBtn').onclick=loadCode;
+  $('#seedInput').onkeydown=e=>{if(e.key==='Enter')loadCode();};
 }
 function renderSetup(){
   stopTimer();ensureGame();
   const teams=S.teams;
-  appEl.innerHTML=`<p><span class="badge ${S.mode==='quick'?'sample':''}">${modeLabel()}</span> <span class="pill">Game code: <b>${esc(S.seed)}</b></span></p>
+  appEl.innerHTML=`<p><span class="badge ${S.mode==='quick'?'sample':''}">${modeLabel()}</span> <span class="pill">Game code: <b>${esc(gameCode(S.mode,S.seed))}</b></span></p>
   <h2>Set up your teams</h2>
   <div class="card">
     <label>How many teams? <select id="nTeams">${[2,3,4,5,6].map(n=>`<option value="${n}" ${teams.length===n?'selected':''}>${n} teams</option>`).join('')}</select></label>
     <div id="teamForms">${teams.map((t,i)=>`<div class="teamrow"><div class="swatch" style="background:${COLOURS[i]}"></div><div><label>Team ${i+1} name<input data-ti="${i}" data-f="name" value="${esc(t.name)}"></label><label>Players (comma separated)<input data-ti="${i}" data-f="players" value="${esc(t.players)}"></label></div></div>`).join('')}</div>
-    <div class="row"><button id="startBtn" type="button">Start ${S.mode==='quick'?'Quick Play':'Full Game'}</button><button id="redrawBtn" class="ghost" type="button">Draw different questions</button><button id="copyBtn" class="ghost" type="button">Copy share link</button></div>
-    <p class="muted">Share the game code <b>${esc(S.seed)}</b> (or the link) and friends get this exact set. “Draw different questions” deals a fresh set.</p>
+    <div class="row"><button id="startBtn" type="button">Start ${S.mode==='quick'?'Quick Play':'Full Game'}</button><button id="redrawBtn" class="ghost" type="button">Draw different questions</button><button id="copyCodeBtn" class="ghost" type="button">Copy code</button><button id="copyBtn" class="ghost" type="button">Copy share link</button></div>
+    <p class="muted">Share the game code <b>${esc(gameCode(S.mode,S.seed))}</b> (or the link) and friends get this exact set — the ${S.mode==='quick'?'Q':'F'}- prefix tells their device it's a ${S.mode==='quick'?'Quick Play':'Full Game'} set, no mode selection needed. “Draw different questions” deals a fresh set.</p>
   </div>`;
   $('#nTeams').onchange=e=>{
     const n=+e.target.value;
@@ -165,13 +191,15 @@ function renderSetup(){
   };
   appEl.querySelectorAll('input[data-ti]').forEach(inp=>inp.onchange=()=>{S.teams[+inp.dataset.ti][inp.dataset.f]=inp.value;save();});
   $('#redrawBtn').onclick=()=>{S.seed=freshSeedAvoidingSeen(S.mode);S.scores={};S.log=[];ensureGame();recordSeen(GAME);save();renderSetup();};
-  $('#copyBtn').onclick=async()=>{try{await navigator.clipboard.writeText(shareURL());$('#copyBtn').textContent='Link copied!';}catch(e){prompt('Copy this link:',shareURL());}};
+  const copyText=async(text,btn,done)=>{try{await navigator.clipboard.writeText(text);btn.textContent=done;}catch(e){prompt('Copy this:',text);}};
+  $('#copyCodeBtn').onclick=e=>copyText(gameCode(S.mode,S.seed),e.target,'Code copied!');
+  $('#copyBtn').onclick=e=>copyText(shareURL(),e.target,'Link copied!');
   $('#startBtn').onclick=()=>{S.round=1;S.qi=0;S.revealed=false;S.phase='intro';save();go('#/intro');};
 }
 function renderIntro(){
   stopTimer();ensureGame();
   const r=GAME.rounds[S.round-1];
-  appEl.innerHTML=`<p><span class="pill">Round ${S.round} of 4 · ${modeLabel()} · Code ${esc(S.seed)}</span></p>
+  appEl.innerHTML=`<p><span class="pill">Round ${S.round} of 4 · ${modeLabel()} · Code ${esc(gameCode(S.mode,S.seed))}</span></p>
   <h1>Round ${S.round} — ${esc(r.name)}</h1>
   <div class="card"><p style="font-size:26px">${esc(r.instruction)}</p>
   <p>${r.questions.length} questions · ${r.timeSeconds} seconds each · ${S.round===4?'Correct +1, wrong −1':'1 point per correct answer'} · questions get harder as the round goes on</p>
@@ -237,7 +265,7 @@ function renderWinner(){
   }
   const winner=S.tieWinner!==undefined?S.teams[S.tieWinner]:sorted[0].t;
   appEl.innerHTML=`<div class="confetti">🎉 ✨ 🏆 ✨ 🎉</div><h1 style="text-align:center">${esc(winner.name)} win!</h1>
-  <p style="text-align:center">Bollywood Baadshahs of the Night — ${modeLabel()} · Game code ${esc(S.seed)}</p>${leaderboardHTML()}
+  <p style="text-align:center">Bollywood Baadshahs of the Night — ${modeLabel()} · Game code ${esc(gameCode(S.mode,S.seed))}</p>${leaderboardHTML()}
   <div class="row" style="margin-top:16px"><button id="againBtn" type="button">Play Again (new questions, same teams)</button><button id="home3" class="ghost" type="button">Back to Home</button></div>`;
   $('#againBtn').onclick=()=>newGame(S.mode);
   $('#home3').onclick=()=>go('#/');
@@ -245,7 +273,7 @@ function renderWinner(){
 function renderCheat(){
   stopTimer();ensureGame();
   const cur=(S.phase==='question'||S.phase==='intro')?curQ():null;
-  appEl.innerHTML=`<h1>Host Cheat Sheet</h1><p><span class="badge ${S.mode==='quick'?'sample':''}">${modeLabel()} · Code ${esc(S.seed)}</span> <span class="muted">Host only — keep this on your phone, never on the TV. Print it as a backup if you like.</span></p>
+  appEl.innerHTML=`<h1>Host Cheat Sheet</h1><p><span class="badge ${S.mode==='quick'?'sample':''}">${modeLabel()} · Code ${esc(gameCode(S.mode,S.seed))}</span> <span class="muted">Host only — keep this on your phone, never on the TV. Print it as a backup if you like.</span></p>
   <div class="card"><h3>Teams</h3><p>${S.teams.map((t,i)=>`<span style="color:${COLOURS[i]}">●</span> <b>${esc(t.name)}</b> — ${esc(t.players)}`).join('<br>')}</p>${leaderboardHTML()}</div>
   <div class="card"><h3>Award log (newest first)</h3><ul class="log">${S.log.length?S.log.map(l=>`<li>${esc(l.q)} · Round ${l.round} · ${esc(l.team)} · ${l.pts>0?'+':''}${l.pts} ${esc(l.note||'')}</li>`).join(''):'<li>No awards yet.</li>'}</ul><button class="ghost" id="undo2" type="button">Undo last award</button> <button class="ghost" id="printBtn" type="button">Print cheat sheet</button></div>
   ${GAME.rounds.map(r=>`<div class="card"><h3>Round ${r.round} — ${esc(r.name)}</h3><ul class="log">${r.questions.map(q=>{const isCur=cur&&q.id===cur.id;return `<li style="${isCur?'background:#3d0a18;padding:6px;border-radius:8px':''}">${isCur?'<b>CURRENT → </b>':''}${esc(q.prompt)}<br><b>Answer:</b> <span class="cheat-answer">${esc(q.answer)}</span>${q.movie&&normMovie(q.movie)!==normMovie(q.answer)?` <span class="muted">(${esc(q.movie)})</span>`:''} <span class="muted">· ${esc(q.difficulty)}</span></li>`;}).join('')}</ul></div>`).join('')}
@@ -259,8 +287,8 @@ function render(){
   const h=location.hash||'#/';
   if(h.startsWith('#/play')){
     const params=new URLSearchParams(h.split('?')[1]||'');
-    const seed=(params.get('seed')||'').toUpperCase(),mode=params.get('mode')==='quick'?'quick':'full';
-    if(seed&&(seed!==S.seed||mode!==S.mode)){newGame(mode,seed);return;}
+    const parsed=parseGameCode(params.get('seed')||'',params.get('mode')==='quick'?'quick':'full');
+    if(parsed&&(parsed.seed!==S.seed||parsed.mode!==S.mode)){newGame(parsed.mode,parsed.seed);return;}
     go('#/setup');return;
   }
   if(h.startsWith('#/cheat-sheet'))return renderCheat();
@@ -275,7 +303,7 @@ if(typeof window!=='undefined'&&appEl){
   window.addEventListener('hashchange',render);
   $('#cheatBtn').onclick=()=>go('#/cheat-sheet');
   $('#homeBtn').onclick=()=>go('#/');
-  (async()=>{try{BANK=await(await fetch(new URL('questions.json?v=8',location.href))).json();}
+  (async()=>{try{BANK=await(await fetch(new URL('questions.json?v=9',location.href))).json();}
     catch(e){appEl.innerHTML='<div class="card"><h2>Could not load questions</h2><p>Open this app over http (or GitHub Pages) so questions.json can load. Error: '+esc(e.message)+'</p></div>';return;}
     render();})();
 }
